@@ -1,0 +1,34 @@
+{
+  "original": {
+    "files": 1,
+    "pass": 1,
+    "fail": 0,
+    "totalLines": 3876,
+    "totalKB": "635.9",
+    "failures": []
+  },
+  "webcrack": {
+    "files": 1,
+    "pass": 1,
+    "fail": 0,
+    "totalLines": 32970,
+    "totalKB": "896.6",
+    "failures": []
+  },
+  "wakaru": {
+    "files": 9,
+    "pass": 9,
+    "fail": 0,
+    "totalLines": 35403,
+    "totalKB": "1090.3",
+    "failures": []
+  },
+  "deunbundle": {
+    "files": 1,
+    "pass": 1,
+    "fail": 0,
+    "totalLines": 19061,
+    "totalKB": "759.9",
+    "failures": []
+  }
+}

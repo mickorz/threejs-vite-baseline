@@ -1,0 +1,4 @@
+# 工具输出为运行产物，可用 tool-evaluation.md 中的复现命令重新生成，不入库
+analysis/webcrack/
+analysis/wakaru/
+analysis/deunbundle/
