@@ -1,0 +1,18 @@
+[0] manifest 校验通过：3 个模块 / 24 个符号，source SHA 冻结一致
+[1] 定位 24/24 个待切符号，切割区间无重叠
+  - [封存跳过] src/storage/records.js（正式源码不覆盖；重新生成请 --force，将备份 .bak）
+  - [生成] src/config/brand.js（9 个导出，init 文本逐字节复制）
+  - [生成] src/config/nickname.js（6 个导出，init 文本逐字节复制）
+[2] 模块处理完成：生成 2，跳过 1
+  - 重组：移除 Gf,Kf,qf,Jf,Yf,Xf,Zf，保留 2 个声明: [629966,630241) -> "var Uf=(e,t)=>`https://x.com/intent/post?text=${encodeURI..."
+  - 整句删除（Bf,Vf）: [629788,629813) -> ""
+  - 整句删除函数声明（gf）: [620473,620743) -> ""
+  - 整句删除函数声明（hf）: [620262,620473) -> ""
+  - 整句删除（df,ff,pf,mf）: [619812,620262) -> ""
+  - 重组：移除 rf，保留 5 个声明: [619075,619656) -> "var af=e=>(Math.floor(e/10)/10).toFixed(1),of=e=>e.length..."
+  - 整句删除（ef,tf）: [618810,618950) -> ""
+  - 重组：移除 Kd,qd,Jd,Yd,Zd,Qd，保留 27 个声明: [574267,618743) -> "var bd=class{constructor(e,t,n,r,i,a){D(this,`slab`,void ..."
+[3] 工作副本重建：重组 8 条语句（净移除 1656B），import 头 3 行
+[4] 校验通过：字符守恒（651141 - 1656 + 213 = 649698），生成物 babel 解析 PASS，无切出符号残留
+
+用时 0.6s

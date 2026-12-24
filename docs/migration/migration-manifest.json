@@ -1,30 +1,60 @@
 {
-  "$comment": "迁移清单：manifest 驱动的生成式迁移。source 为冻结的原始 Bundle（字节不变）；cut 符号从原文逐字节切出到 target 模块；工作副本 = 原文 - 切出声明 + import 头。回滚 = main.js 改回引用原 bundle。",
-  "version": 1,
-  "batch": "3.1-storage",
+  "$comment": "迁移清单 v2（Batch 3.2）：manifest 驱动的生成式迁移。三层文件模型见 docs/migration/generator-semantics.md：source 永远只读；modules 中 sealed=true 的为正式源码（Generator 不覆盖）；appBundle 为可重复生成的工作副本。回滚 = main.js 改回引用 source。",
+  "version": 2,
   "source": "src/legacy/game.bundle.js",
+  "sourceSha256": "d8dfeac2332f8f4de53efdee8e31b34799dbd22863c8cac75e57828764db9848",
   "output": {
-    "appBundle": "src/legacy/game.bundle.app.js",
-    "module": "src/storage/records.js",
-    "moduleImportFromAppBundle": "../storage/records.js"
+    "appBundle": "src/legacy/game.bundle.app.js"
   },
-  "cut": [
-    { "name": "Kd", "role": "存档日志 localStorage key（推断）", "verified": true },
-    { "name": "qd", "role": "个人最佳 localStorage key（推断）", "verified": true },
-    { "name": "Jd", "role": "历史版本遗留 key 列表（推断）", "verified": true },
-    { "name": "Yd", "role": "有限数值校验（推断）", "verified": true },
-    { "name": "Zd", "role": "localStorage 安全读取（推断）", "verified": true },
-    { "name": "Qd", "role": "localStorage 安全写入（推断）", "verified": true },
-    { "name": "ef", "role": "成绩比较（剩余优先）（推断）", "verified": true },
-    { "name": "tf", "role": "读取个人最佳（推断）", "verified": true },
-    { "name": "rf", "role": "清除全部游戏存储 key（推断）", "verified": true }
-  ],
-  "deferred": [
-    { "name": "Xd", "reason": "依赖 gameplay 区域表 j（e.count.length===j.length），闭包不完整，本刀不迁" },
-    { "name": "$d", "reason": "依赖 Xd，连带留在 bundle（bundle 内经 import 引用 Zd/Kd 路径不变）" },
-    { "name": "nf", "reason": "依赖 $d，同上" },
-    { "name": "af", "reason": "跨模块共享格式化（被 cf/Hf/ep/rm/um 等引用），属 UI/结算侧，非存储职责" },
-    { "name": "of/sf/cf", "reason": "统计格式化，sf 依赖 j，与 gameplay 耦合" }
+  "modules": [
+    {
+      "path": "src/storage/records.js",
+      "batch": "3.1",
+      "sealed": true,
+      "$comment": "Batch 3.1 已验收的 Storage 正式源码：开发者可直接编辑，Generator 不得静默覆盖",
+      "symbols": [
+        { "name": "Kd", "role": "存档日志 localStorage key（推断）" },
+        { "name": "qd", "role": "个人最佳 localStorage key（推断）" },
+        { "name": "Jd", "role": "历史版本遗留 key 列表（推断）" },
+        { "name": "Yd", "role": "有限数值校验（推断）" },
+        { "name": "Zd", "role": "localStorage 安全读取（推断）" },
+        { "name": "Qd", "role": "localStorage 安全写入（推断）" },
+        { "name": "ef", "role": "成绩比较（剩余优先）（推断）" },
+        { "name": "tf", "role": "读取个人最佳（推断）" },
+        { "name": "rf", "role": "清除全部游戏存储 key（推断）" }
+      ]
+    },
+    {
+      "path": "src/config/brand.js",
+      "batch": "3.2",
+      "sealed": false,
+      "$comment": "分享与品牌展示常量（A 类样本）：全部字面量零依赖，引用方 Qf/ep/Hf/zm 留在 bundle",
+      "symbols": [
+        { "name": "Bf", "role": "游戏标题（推断）" },
+        { "name": "Vf", "role": "分享 hashtag（推断）" },
+        { "name": "Gf", "role": "分享画布宽（推断）" },
+        { "name": "Kf", "role": "分享画布高（推断）" },
+        { "name": "qf", "role": "分享画布可视高（推断）" },
+        { "name": "Jf", "role": "分享图背景色（推断）" },
+        { "name": "Yf", "role": "分享图前景色（推断）" },
+        { "name": "Xf", "role": "分享图辅助色（推断）" },
+        { "name": "Zf", "role": "站点域名（推断）" }
+      ]
+    },
+    {
+      "path": "src/config/nickname.js",
+      "batch": "3.2",
+      "sealed": false,
+      "$comment": "昵称校验逻辑（B+C 类样本）：模块内闭包完整 gf->df,ff,hf->pf,mf，引用方 Lf/bm/Um 留在 bundle",
+      "symbols": [
+        { "name": "df", "role": "默认昵称（推断）" },
+        { "name": "ff", "role": "昵称格式正则（推断）" },
+        { "name": "pf", "role": "屏蔽词正则（推断）" },
+        { "name": "mf", "role": "屏蔽词例外正则（推断）" },
+        { "name": "hf", "role": "屏蔽词检测（含例外豁免）（推断）" },
+        { "name": "gf", "role": "昵称清洗与校验（推断）" }
+      ]
+    }
   ],
   "invariants": [
     "source 文件字节级不变（npm run check 继续保障）",
