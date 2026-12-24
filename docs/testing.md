@@ -16,11 +16,11 @@ Acceptance for this project = environment OK + baseline integrity + dev/build/pr
 ## Smoke Test
 
 - [ ] `npm run dev` starts without a port error
-- [ ] http://127.0.0.1:5173/ loads the game page
+- [ ] http://127.0.0.1:5181/ loads the game page
 - [ ] The scene renders and the game is interactive (no console errors blocking play)
 - [ ] `node scripts/check-http.mjs` passes against the dev server
 - [ ] `npm run build` completes and `dist/` contains `index.html` plus assets
-- [ ] `npm run preview` serves http://127.0.0.1:4173/ and the game runs the same
+- [ ] `npm run preview` serves http://127.0.0.1:4373/ and the game runs the same
 
 ## Final Checklist
 

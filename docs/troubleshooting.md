@@ -8,7 +8,7 @@
 
 ## Runtime
 
-**Dev server exits immediately with "Port 5173 is already in use"** — `server.port` is `strictPort`, Vite refuses to fall back. Find the listener (`netstat -ano | findstr 5173` on Windows) and stop it, or temporarily change the port in `vite.config.js` for local runs.
+**Dev server exits immediately with "Port 5181 is already in use"** — `server.port` is `strictPort`, Vite refuses to fall back. Find the listener (`netstat -ano | findstr 5181` on Windows) and stop it, or temporarily change the port in `vite.config.js` for local runs.
 
 **Assets 404 after deploying the build** — `base` is `'/'` and asset paths are absolute; the site must be served at the domain root, not a subpath.
 

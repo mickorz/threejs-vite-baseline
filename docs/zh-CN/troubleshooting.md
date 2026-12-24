@@ -8,7 +8,7 @@
 
 ## 运行阶段
 
-**Dev 服务器启动即退出，提示 "Port 5173 is already in use"** — `server.port` 配置了 `strictPort`，Vite 拒绝自动换端口。找到占用进程（Windows 用 `netstat -ano | findstr 5173`）并停掉，或临时改 `vite.config.js` 端口供本机使用。
+**Dev 服务器启动即退出，提示 "Port 5181 is already in use"** — `server.port` 配置了 `strictPort`，Vite 拒绝自动换端口。找到占用进程（Windows 用 `netstat -ano | findstr 5181`）并停掉，或临时改 `vite.config.js` 端口供本机使用。
 
 **部署后资源 404** — `base` 为 `'/'`，资源路径是绝对路径，站点必须部署在域名根目录，不能挂在子路径下。
 

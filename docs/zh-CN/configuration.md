@@ -14,8 +14,8 @@
 | `build.emptyOutDir` | boolean | `true` | 每次构建前清空 `dist/` |
 | `build.assetsInlineLimit` | number | `0` | 资源一律不内联，保持产物字节忠实 |
 | `server.host` | string | `'127.0.0.1'` | Dev 服务器仅绑定本机 |
-| `server.port` | number | `5173` | Dev 端口，`strictPort` 被占用时启动失败 |
-| `preview.port` | number | `4173` | `vite preview` 端口，同样 `strictPort` |
+| `server.port` | number | `5181` | Dev 端口，`strictPort` 被占用时启动失败 |
+| `preview.port` | number | `4373` | `vite preview` 端口，同样 `strictPort` |
 
 ### `package.json`
 

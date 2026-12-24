@@ -31,5 +31,5 @@ Scenario: quick check that dev or preview serves the page without driving a brow
 Scenario: verify the production build behaves like dev.
 
 1. `npm run build` — output lands in `dist/`.
-2. `npm run preview` — open http://127.0.0.1:4173/.
+2. `npm run preview` — open http://127.0.0.1:4373/.
 3. Expected: the game runs the same as on the dev server.

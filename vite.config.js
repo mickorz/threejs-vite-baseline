@@ -8,6 +8,6 @@ export default defineConfig({
     emptyOutDir: true,
     assetsInlineLimit: 0,
   },
-  server: { host: '127.0.0.1', port: 5173, strictPort: true },
-  preview: { host: '127.0.0.1', port: 4173, strictPort: true },
+  server: { host: '127.0.0.1', port: 5181, strictPort: true },
+  preview: { host: '127.0.0.1', port: 4373, strictPort: true },
 });

@@ -8,9 +8,9 @@ Node.js >= 22.12.0。命令见 `package.json`：
 
 | 命令 | 用途 |
 |---|---|
-| `npm run dev` | 开发服务器 http://127.0.0.1:5173/ |
+| `npm run dev` | 开发服务器 http://127.0.0.1:5181/ |
 | `npm run build` | 生产构建，输出到 `dist/` |
-| `npm run preview` | 预览 `dist/`，地址 http://127.0.0.1:4173/ |
+| `npm run preview` | 预览 `dist/`，地址 http://127.0.0.1:4373/ |
 | `npm run check` | 基线一致性检查（33 个输入，字节级） |
 
 ## 架构速览
@@ -37,7 +37,7 @@ docs/                       采集记录、清单、SHA-256 基线、冒烟日�
 
 ## 本地开发流程
 
-1. `npm run dev`，打开 http://127.0.0.1:5173/。
+1. `npm run dev`，打开 http://127.0.0.1:5181/。
 2. 修改 `src/` 下的代码（入口实验），Vite 热更新。
 3. 提交前：`npm run check` + 浏览器实测受影响 UI。
 4. 过程文档进 `dev-docs/`，读者向文档进 `docs/`（规范见 `CLAUDE.md`）。

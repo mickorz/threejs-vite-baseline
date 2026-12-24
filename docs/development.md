@@ -8,9 +8,9 @@ Node.js >= 22.12.0. Commands (see `package.json`):
 
 | Command | Purpose |
 |---|---|
-| `npm run dev` | Dev server at http://127.0.0.1:5173/ |
+| `npm run dev` | Dev server at http://127.0.0.1:5181/ |
 | `npm run build` | Production build into `dist/` |
-| `npm run preview` | Serve `dist/` at http://127.0.0.1:4173/ |
+| `npm run preview` | Serve `dist/` at http://127.0.0.1:4373/ |
 | `npm run check` | Baseline integrity check (33 inputs, byte-level) |
 
 ## Architecture at a Glance
@@ -37,7 +37,7 @@ Key constraint: the game keeps using the Three.js r180 inside the bundle — do 
 
 ## Local Development Loop
 
-1. `npm run dev`, open http://127.0.0.1:5173/.
+1. `npm run dev`, open http://127.0.0.1:5181/.
 2. Change code under `src/` (entry experiments), Vite hot-reloads.
 3. Before committing: `npm run check` plus a browser pass on affected UI.
 4. Process documents go to `dev-docs/`, reader-facing docs to `docs/` (see `CLAUDE.md`).

@@ -30,7 +30,7 @@ This runs `scripts/check-baseline.mjs`, a byte-level integrity check over the 33
 npm run dev
 ```
 
-Open http://127.0.0.1:5173/ — the game page should load and run as in the original client.
+Open http://127.0.0.1:5181/ — the game page should load and run as in the original client.
 
 ## Next Steps
 

@@ -14,8 +14,8 @@ All runtime configuration lives in `vite.config.js`; the Node.js requirement is 
 | `build.emptyOutDir` | boolean | `true` | Cleans `dist/` before each build |
 | `build.assetsInlineLimit` | number | `0` | Never inlines assets, keeps output byte-faithful |
 | `server.host` | string | `'127.0.0.1'` | Dev server binds to localhost only |
-| `server.port` | number | `5173` | Dev server port, `strictPort` — startup fails if taken |
-| `preview.port` | number | `4173` | `vite preview` port, `strictPort` as well |
+| `server.port` | number | `5181` | Dev server port, `strictPort` — startup fails if taken |
+| `preview.port` | number | `4373` | `vite preview` port, `strictPort` as well |
 
 ### `package.json`
 

@@ -31,5 +31,5 @@
 场景：确认生产构建行为与 dev 一致。
 
 1. `npm run build` — 产物输出到 `dist/`。
-2. `npm run preview` — 打开 http://127.0.0.1:4173/。
+2. `npm run preview` — 打开 http://127.0.0.1:4373/。
 3. 预期：游戏运行表现与 dev 服务器一致。
