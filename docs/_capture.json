@@ -1,0 +1,37 @@
+{
+ "source": "https://zangeki-tofu.kumao.app/",
+ "entryUrl": "https://zangeki-tofu.kumao.app/",
+ "platform": "standalone",
+ "engine": {
+  "id": "three",
+  "name": "Three.js",
+  "evidence": [
+   "code:THREE.* / WebGLRenderer"
+  ]
+ },
+ "engineProbe": {
+  "id": "three",
+  "evidence": [
+   "code:THREE.* / WebGLRenderer"
+  ]
+ },
+ "strategy": "static-download",
+ "files": 34,
+ "bytes": 7566770,
+ "localizedExternal": 0,
+ "strippedRedirects": 0,
+ "externalRefs": [
+  "https://kumao.app/privacy.html"
+ ],
+ "skipped": [
+  "https://zangeki-tofu.kumao.app/zangeki-tofu.kumao.app/og.jpg (HTTP 404)",
+  "https://zangeki-tofu.kumao.app/kumao.app/privacy.html (HTTP 404)",
+  "https://zangeki-tofu.kumao.app/pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${Te}`,Oe=location.hostname===`zangeki-tofu.kumao.app`,ke=`none`,Ae=null,je=0,Me=new (HTTP 404)"
+ ],
+ "notes": "直链单页游戏：静态源码下载（入口 HTML + 同域资源递归落盘 + 外部引用本地化改写），未抓门户页；运行时按 /a/ 前缀补采 24 个素材（room.bin/chef.bin/*.webp/run.mp3/title.mp3），og.jpg 一并补采；/api/start 为在线接口，离线降级不影响游玩",
+ "verified": "ego 浏览器打开 _local.html：无 404（除 /api/start 接口降级），标题页→点击はじめる→view=run，HUD 显示 100.0% 与 288cm 倒计时",
+ "localization": {
+  "lang": "zh-CN",
+  "note": "已汉化：index.html 与 assets/index-arjBSyvY.js 的日文界面文案替换为简体中文，语言标记改为 zh-CN；屏蔽词表与功能正则保持原样；音频仍为日文原音"
+ }
+}

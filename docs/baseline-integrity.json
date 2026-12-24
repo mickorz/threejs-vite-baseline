@@ -1,0 +1,134 @@
+[
+  {
+    "path": "public/a/blade.webp",
+    "sha256": "66df160b902be75b4b71ac6837cf9a087f6cba5330b1557b60c68f4c9498f053"
+  },
+  {
+    "path": "public/a/blade_m.webp",
+    "sha256": "8b3348cdf2efe19293cb5bee459584c97877c4dddb8796770bce10998e7bebd4"
+  },
+  {
+    "path": "public/a/board.webp",
+    "sha256": "9171e8b5342a84caaf5bd318c78175265d6eb3eb95b3add873e03d9c200d0caa"
+  },
+  {
+    "path": "public/a/board_m.webp",
+    "sha256": "d25e50228c1487ab70b34011b94f7628a25099bffe357302e1eeeaf2e923b331"
+  },
+  {
+    "path": "public/a/board_n.webp",
+    "sha256": "e2b99defd3cc610ec2449b630ac9390a5f97a09602b2a4eac08aec3c706d28c4"
+  },
+  {
+    "path": "public/a/boardlm.webp",
+    "sha256": "2e34e9de37d6ac1ee1f1b4b435fbd8673070a6ecbd9a818411b257a80754b447"
+  },
+  {
+    "path": "public/a/chef.bin",
+    "sha256": "5a9981351427f07f42cff3b4f1a394da97939f2cae6f43f3039738e760406ee9"
+  },
+  {
+    "path": "public/a/cloth.webp",
+    "sha256": "f9dc90620e2c7449d9346a575f0e8a12a3abda21ac6aa23e9b65bc1e9050d990"
+  },
+  {
+    "path": "public/a/cloth_m.webp",
+    "sha256": "d07e88855d87cd16c624333cf4d2ba43ecd022a030b8ea4d178f4be8423578f0"
+  },
+  {
+    "path": "public/a/cloth_n.webp",
+    "sha256": "1daaed40c6efe98dcb9fa18f6e5fd255d2936799cdb09b3e526ccd888ffa842e"
+  },
+  {
+    "path": "public/a/env.webp",
+    "sha256": "79eb20edc1efc4e34bf1448c29035a37d423c7d4a36d4c89cb5ce3b188aec67e"
+  },
+  {
+    "path": "public/a/eye.webp",
+    "sha256": "314799d94f386f58bb805dd491ebb49577cd430c621ddf375a9ecc54af86f8c7"
+  },
+  {
+    "path": "public/a/room.bin",
+    "sha256": "9ce860acfeccf61c1f3f5efa0cc4132add595598d517ac2b0ffba9a08101fe83"
+  },
+  {
+    "path": "public/a/roomA.webp",
+    "sha256": "5f086f93df68482c986aaf10b8c5c727bd09e5833d28753ef02c04144fa55162"
+  },
+  {
+    "path": "public/a/roomB.webp",
+    "sha256": "581cc3ed033cc1e540cc96fa3a3a13ee6ca1c62fa2434d94d1c632a76dcd7cae"
+  },
+  {
+    "path": "public/a/run.mp3",
+    "sha256": "f86b051a9d78eb6420accb6d71fc9a2fe660a78b8b72907031d8949e1b9628ae"
+  },
+  {
+    "path": "public/a/skin.webp",
+    "sha256": "6924059e248b31e357f9709cc1febcabfcfdfd96d3ff56f9e47b1319f401fba8"
+  },
+  {
+    "path": "public/a/skin_m.webp",
+    "sha256": "bda069bfb980e04515e867f21604740a0d17316faa09a8ead16e2ff2ae8302ca"
+  },
+  {
+    "path": "public/a/skin_n.webp",
+    "sha256": "2da39cce14fc8d0ef4ffaab4de25b50091d2b47857cbeef1f05610fc5a847083"
+  },
+  {
+    "path": "public/a/soup_p.webp",
+    "sha256": "b086c2660674b1e92e6c4f917f02dc66342a399865585af26093cdd2a4e8b42e"
+  },
+  {
+    "path": "public/a/soup_w.webp",
+    "sha256": "9a3cbad13805e466e235e876a15b351204e9630853f0f48e766f290806f97b3e"
+  },
+  {
+    "path": "public/a/title.mp3",
+    "sha256": "d21a0789a84b97ad773c0cbfba524a1419cdcf1eb5c856a6fd366fa1651cc266"
+  },
+  {
+    "path": "public/a/tofu.webp",
+    "sha256": "ff0b631c644e75215b16e5b6e0ee07b7bf65cd521309b4ca65754221fc0fff54"
+  },
+  {
+    "path": "public/a/tofu_n.webp",
+    "sha256": "71170ae4d209d8dfd64fa7a4fbe09b41ef5d091420a9ce3f8d085e6140f0a591"
+  },
+  {
+    "path": "public/assets/gothic-BXO4bjYB.woff2",
+    "sha256": "713d69e23f9846984444d1904a62992cc08cfda31f30be8636bc7354507666c8"
+  },
+  {
+    "path": "public/assets/gothicb-BhErGHgv.woff2",
+    "sha256": "cb9077897b59edcd879d123c33a3a04e85f9a3b723d78ef6f3d634652e489f7c"
+  },
+  {
+    "path": "public/assets/mincho-Ml935Jkh.woff2",
+    "sha256": "fc262ec5d04e39c66d38294c2cdf33a7a512414d5697bc4d45375694a9cd2f44"
+  },
+  {
+    "path": "public/assets/num-Dfs2SapP.woff2",
+    "sha256": "7ae75dd3600bddb8bfbd87dc0eeba768744d17d4138ec683eed42abb974fd2a5"
+  },
+  {
+    "path": "public/boot.js",
+    "sha256": "03b58ad586349e59bfcd532b3a03ff93aaa512194409574b386e220a46dbd03b"
+  },
+  {
+    "path": "public/icon.png",
+    "sha256": "a1f09a8d11a2c512fa47b2bf9c34e31403c6cc9412eb3e470a7b98bcd06880bc"
+  },
+  {
+    "path": "public/og.jpg",
+    "sha256": "328ecd2b40393f520f7d05299627728295b82800d942952b75b6d5886529030c"
+  },
+  {
+    "path": "src/legacy/game.bundle.js",
+    "sha256": "d8dfeac2332f8f4de53efdee8e31b34799dbd22863c8cac75e57828764db9848"
+  },
+  {
+    "path": "src/legacy/game.css",
+    "sha256": "75a6b17b58c69e05a2d7cb9da53e907b3a1b8e5e10ccb85db50d51970b04df42"
+  }
+]

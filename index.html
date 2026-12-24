@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>斩击豆腐</title>
+<meta name="description" content="豆腐要躲开菜刀的斩击，在砧板上走完3米，全程1分钟。到达厨师那里时，还能剩下百分之几？">
+<link rel="canonical" href="https://zangeki-tofu.kumao.app/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="斩击豆腐"><meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="斩击豆腐"><meta property="og:description" content="豆腐要躲开菜刀的斩击，在砧板上走完3米，全程1分钟。到达厨师那里时，还能剩下百分之几？"><meta property="og:url" content="https://zangeki-tofu.kumao.app/">
+<meta property="og:image" content="https://zangeki-tofu.kumao.app/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="夜晚的厨房。砧板尽头拿着菜刀的厨师，和近处的豆腐。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0a09">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0a09'/%3E%3Cpath d='M8 7h16v18H8z' fill='%23f1e9d8'/%3E%3Cpath d='M4 25 28 9' stroke='%230b0a09' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="/icon.png">
+<link rel="preload" href="/assets/gothic-BXO4bjYB.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/mincho-Ml935Jkh.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/num-Dfs2SapP.woff2" as="font" type="font/woff2" crossorigin>
+  <script nonce="gMXQycNeMrVWYRh2APff0sQL" type="module" crossorigin src="/src/main.js"></script>
+  <link rel="stylesheet" crossorigin href="/src/legacy/game.css">
+</head>
+<body data-view="load">
+<canvas id="stage" tabindex="0" role="application" aria-label="在砧板上前进的豆腐。左右滑动或按左右方向键移动，躲开显示为光线的斩击。"></canvas>
+
+<div id="load"><p>准备中</p><i><b></b></i></div>
+
+<div id="hud" hidden aria-hidden="true">
+  <p id="left"><b>100.0</b><span>%</span></p>
+  <p id="cm"><span>还剩</span><b>300</b><span>cm</span></p>
+  <div id="road"><i></i></div>
+</div>
+<p id="say" aria-live="polite"></p>
+<p id="hint" hidden><svg viewBox="0 0 120 24" aria-hidden="true"><path d="M2 12H118M2 12l9-8M2 12l9 8M118 12l-9-8M118 12l-9 8"/></svg><span>左右滑动</span></p>
+<button id="mute" type="button" aria-pressed="false" aria-label="静音"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="box" d="M4 9.5v5h3.4L12 18.6V5.4L7.4 9.5z"/><path class="wave" d="M15.2 9a4.2 4.2 0 0 1 0 6M17.8 6.6a7.6 7.6 0 0 1 0 10.8"/><path class="off" d="M15.5 9.5l5 5M20.5 9.5l-5 5"/></svg></button>
+
+<main id="title" hidden>
+  <h1><span>斩击</span><span>豆腐</span></h1>
+  <div class="act">
+    <p class="lead">距厨师3米。<br>你能剩下百分之几走到终点？</p>
+    <p id="best" hidden></p>
+    <button id="go" class="main" type="button">开始</button>
+    <div class="sub"><button id="openRank" type="button">排行榜</button><button id="open" type="button">记录与练习</button><a href="https://zangeki-versus.kumao.app/" rel="noopener" aria-label="打开斩击豆腐 1对1（玩家对战）">1对1</a></div>
+  </div>
+</main>
+
+<section id="result" hidden aria-label="结果">
+  <p id="what"></p>
+  <p id="big"><b></b><span></span></p>
+  <p id="record"></p>
+  <form id="entry" hidden autocomplete="off">
+    <label for="name">上榜昵称</label>
+    <div><input id="name" maxlength="10" enterkeyhint="send" autocapitalize="off" spellcheck="false" placeholder="最多10个字"><button type="submit">上榜</button></div>
+    <p id="sent" aria-live="polite"></p>
+  </form>
+  <button id="again" class="main" type="button">再来一次</button>
+  <div class="sub"><button id="share" type="button">分享</button><button id="resultRank" type="button">排行榜</button><button id="home" type="button">返回封面</button></div>
+  <p id="by">作者 <a href="https://x.com/Kumao_Kaihatsu" target="_blank" rel="noopener">熊男（X）</a><a href="https://kumao.app/" target="_blank" rel="noopener" aria-label="其他游戏（熊男的作品列表）">其他游戏</a><a href="https://kumao.app/privacy.html" target="_blank" rel="noopener">隐私政策</a></p>
+</section>
+
+<p id="heard" aria-live="polite"></p>
+<button id="resume" type="button" hidden>点击继续</button>
+
+<dialog id="rank" aria-labelledby="rankName">
+  <header><h2 id="rankName" tabindex="-1">排行榜</h2><button class="close" type="button" aria-label="关闭"></button></header>
+  <div id="todo" hidden><p></p><button class="main" type="button"></button></div>
+  <p id="rankNote" aria-live="polite"></p>
+  <p id="peak" hidden><span class="k">理论值 100% 到达（参考记录）</span><span class="w"></span></p>
+  <ol id="rows"></ol>
+  <p id="mine"></p>
+  <p class="fine">按到达时剩余比例排序。设备运行缓慢、游戏进度变慢的局不计入排行榜，中途长时间暂停的局也不计入。所有人只能看到昵称和剩余百分比。为确认剩余比例，会上传手指操作和设备编号。剩余50%以上的局以及需要验证真人操作的局，为便于事后核对也会保存手指操作数据（删除我的排名时一并删除）。结果画面会显示 Google 广告，详情请见<a href="https://kumao.app/privacy.html" target="_blank" rel="noopener">隐私政策</a>。<button id="forget" type="button">删除我的排名</button></p>
+</dialog>
+
+<dialog id="book" aria-labelledby="bookName">
+  <header><h2 id="bookName" tabindex="-1">记录与练习</h2><button class="close" type="button" aria-label="关闭"></button></header>
+  <h3>从途中开始练习</h3><div id="zones"></div>
+  <h3>被击中次数<small>最近10次的中位数</small></h3><table id="sums"></table>
+  <h3>最近的游玩</h3><ol id="runs"></ol>
+  <p class="fine">数据只保存在本设备中。为统计游玩次数，每局会匿名（不带昵称和设备编号）上传：是否练习、是否到达、前进距离、剩余比例、是否为打开后的第一局、是否为无记录设备、是否可上榜。练习不计入个人最佳和排行榜。<button id="copy" type="button">复制文字</button><button id="wipe" type="button">删除记录</button></p>
+</dialog>
+<noscript><style>#load{display:none!important}</style><p class="fail">本游戏需要 JavaScript。<br>请启用后重新打开。</p></noscript>
+<template id="bootFail"><p class="fail">无法运行。<br>请检查网络后重新打开。<br>如果仍未解决，<br>请换一个浏览器或设备试试。</p></template>
+<script nonce="gMXQycNeMrVWYRh2APff0sQL" src="/boot.js"></script>
+</body></html>
