@@ -98,6 +98,15 @@ function symbolOfPos(p) {
   return p < r.end ? r.id : null;
 }
 
+// 声明归属：绑定名 -> 符号 id（minified 顶层名唯一；declarator 位置反查会因 "name=" 前缀偏移落入间隙返回 null）
+const nameToSym = new Map();
+const nameClash = [];
+for (const s of symbols) {
+  if (nameToSym.has(s.name)) nameClash.push(s.name);
+  else nameToSym.set(s.name, s.id);
+}
+if (nameClash.length > 0) console.log(`  警告: 重名符号(取首个): ${[...new Set(nameClash)].join(",")}`);
+
 function classifyKind(init, kind) {
   if (!init) return kind === "const" ? "const-empty" : `decl-${kind}`;
   switch (init.type) {
@@ -123,8 +132,8 @@ traverse(ast, {
     const bindings = programPath.scope.bindings;
     let refCount = 0, unmatched = 0;
     for (const [name, binding] of Object.entries(bindings)) {
-      // 声明归属：定位绑定声明位置所属的符号（引用一般发生在另一个符号体内，形成依赖边）
-      const declSymId = symbolOfPos(binding.path.node.start ?? 0);
+      // 声明归属：直接按绑定名映射（避免 declarator 位置反查的 "name=" 前缀偏移问题）
+      const declSymId = nameToSym.get(name) ?? null;
       const paths = [
         ...binding.referencePaths.map((p) => ({ p, kind: "read" })),
         ...binding.constantViolations.map((p) => ({ p, kind: "write" })),

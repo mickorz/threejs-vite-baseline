@@ -1,0 +1,35 @@
+{
+  "$comment": "迁移清单：manifest 驱动的生成式迁移。source 为冻结的原始 Bundle（字节不变）；cut 符号从原文逐字节切出到 target 模块；工作副本 = 原文 - 切出声明 + import 头。回滚 = main.js 改回引用原 bundle。",
+  "version": 1,
+  "batch": "3.1-storage",
+  "source": "src/legacy/game.bundle.js",
+  "output": {
+    "appBundle": "src/legacy/game.bundle.app.js",
+    "module": "src/storage/records.js",
+    "moduleImportFromAppBundle": "../storage/records.js"
+  },
+  "cut": [
+    { "name": "Kd", "role": "存档日志 localStorage key（推断）", "verified": true },
+    { "name": "qd", "role": "个人最佳 localStorage key（推断）", "verified": true },
+    { "name": "Jd", "role": "历史版本遗留 key 列表（推断）", "verified": true },
+    { "name": "Yd", "role": "有限数值校验（推断）", "verified": true },
+    { "name": "Zd", "role": "localStorage 安全读取（推断）", "verified": true },
+    { "name": "Qd", "role": "localStorage 安全写入（推断）", "verified": true },
+    { "name": "ef", "role": "成绩比较（剩余优先）（推断）", "verified": true },
+    { "name": "tf", "role": "读取个人最佳（推断）", "verified": true },
+    { "name": "rf", "role": "清除全部游戏存储 key（推断）", "verified": true }
+  ],
+  "deferred": [
+    { "name": "Xd", "reason": "依赖 gameplay 区域表 j（e.count.length===j.length），闭包不完整，本刀不迁" },
+    { "name": "$d", "reason": "依赖 Xd，连带留在 bundle（bundle 内经 import 引用 Zd/Kd 路径不变）" },
+    { "name": "nf", "reason": "依赖 $d，同上" },
+    { "name": "af", "reason": "跨模块共享格式化（被 cf/Hf/ep/rm/um 等引用），属 UI/结算侧，非存储职责" },
+    { "name": "of/sf/cf", "reason": "统计格式化，sf 依赖 j，与 gameplay 耦合" }
+  ],
+  "invariants": [
+    "source 文件字节级不变（npm run check 继续保障）",
+    "切出符号零 constantViolations（var 声明后无再赋值，export const 安全）",
+    "切出符号顶层声明无副作用（字面量/箭头函数/函数声明）",
+    "bundle 内其余引用处零修改（import 同名绑定替换）"
+  ]
+}

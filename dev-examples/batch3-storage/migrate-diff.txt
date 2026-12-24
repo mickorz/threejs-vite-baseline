@@ -1,0 +1,9 @@
+[1] 定位 9/9 个待切符号
+[2] 生成 src/storage/records.js（9 个导出，init 文本逐字节复制）
+  - 重组：移除 rf，保留 5 个声明: [619075,619656) -> "var af=e=>(Math.floor(e/10)/10).toFixed(1),of=e=>e.length..."
+  - 整句删除（ef,tf）: [618810,618950) -> ""
+  - 重组：移除 Kd,qd,Jd,Yd,Zd,Qd，保留 27 个声明: [574267,618743) -> "var bd=class{constructor(e,t,n,r,i,a){D(this,`slab`,void ..."
+[3] 生成 src/legacy/game.bundle.app.js：重组 3 条语句（净移除 609B），插入 import 头（76B）
+[4] 校验通过：字符守恒（651141 - 609 + 76 = 650608），生成物 babel 解析 PASS
+
+用时 0.7s

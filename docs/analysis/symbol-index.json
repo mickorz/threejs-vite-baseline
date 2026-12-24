@@ -5,7 +5,7 @@
     "totalBytes": 651141,
     "totalLines": 3876,
     "symbolCount": 901,
-    "generatedAt": "2026-12-24T03:46:51.441Z",
+    "generatedAt": "2026-12-24T04:15:46.654Z",
     "tool": "@babel/parser + @babel/traverse (dev-examples/bundle-unpack/analysis/ast/analyze.mjs)",
     "note": "职责与模块名为启发式推断，非原始开发者命名；confidence 字段标注可信度"
   },
@@ -62,7 +62,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0003",
@@ -86,8 +86,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0004",
@@ -112,7 +112,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0005",
@@ -137,7 +137,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0006",
@@ -162,7 +162,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0007",
@@ -187,7 +187,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 7
     },
     {
       "id": "S0008",
@@ -211,8 +211,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 2,
+      "refsInCount": 1
     },
     {
       "id": "S0009",
@@ -236,8 +236,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 2,
+      "refsInCount": 1
     },
     {
       "id": "S0010",
@@ -262,7 +262,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 7
     },
     {
       "id": "S0011",
@@ -287,7 +287,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 7
     },
     {
       "id": "S0012",
@@ -312,7 +312,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0013",
@@ -337,7 +337,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0014",
@@ -362,7 +362,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0015",
@@ -436,7 +436,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 2,
       "refsInCount": 9
     },
     {
@@ -461,7 +461,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 2,
       "refsInCount": 1
     },
     {
@@ -486,7 +486,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 1,
       "refsInCount": 1
     },
     {
@@ -511,7 +511,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 5,
+      "refsOutCount": 6,
       "refsInCount": 2
     },
     {
@@ -561,7 +561,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 1,
+      "refsOutCount": 3,
       "refsInCount": 1
     },
     {
@@ -586,7 +586,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 2,
+      "refsOutCount": 8,
       "refsInCount": 2
     },
     {
@@ -812,7 +812,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 5
     },
     {
       "id": "S0033",
@@ -837,7 +837,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0034",
@@ -862,7 +862,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 10
     },
     {
       "id": "S0035",
@@ -887,7 +887,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0036",
@@ -912,7 +912,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0037",
@@ -937,7 +937,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0038",
@@ -962,7 +962,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0039",
@@ -987,7 +987,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 10
     },
     {
       "id": "S0040",
@@ -1012,7 +1012,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0041",
@@ -1037,7 +1037,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0042",
@@ -1062,7 +1062,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0043",
@@ -1087,7 +1087,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 6
     },
     {
       "id": "S0044",
@@ -1111,8 +1111,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 6,
+      "refsInCount": 1
     },
     {
       "id": "S0045",
@@ -1137,7 +1137,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0046",
@@ -1162,7 +1162,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0047",
@@ -1187,7 +1187,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 5
     },
     {
       "id": "S0048",
@@ -1212,7 +1212,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 6
     },
     {
       "id": "S0049",
@@ -1237,7 +1237,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0050",
@@ -1287,7 +1287,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0052",
@@ -1312,7 +1312,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0053",
@@ -1337,7 +1337,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 6
     },
     {
       "id": "S0054",
@@ -1411,7 +1411,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 1,
+      "refsOutCount": 4,
       "refsInCount": 3
     },
     {
@@ -1436,7 +1436,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 1,
+      "refsOutCount": 2,
       "refsInCount": 4
     },
     {
@@ -1536,8 +1536,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 3
     },
     {
       "id": "S0062",
@@ -1561,8 +1561,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 10,
+      "refsInCount": 1
     },
     {
       "id": "S0063",
@@ -1588,8 +1588,8 @@
       "inferredRole": "gameplay-geometry",
       "candidateModule": "gameplay",
       "confidence": "low",
-      "refsOutCount": 59,
-      "refsInCount": 0
+      "refsOutCount": 111,
+      "refsInCount": 4
     },
     {
       "id": "S0064",
@@ -1614,7 +1614,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0065",
@@ -1638,8 +1638,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 2,
+      "refsInCount": 2
     },
     {
       "id": "S0066",
@@ -1664,7 +1664,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0067",
@@ -1689,7 +1689,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0068",
@@ -1713,8 +1713,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0069",
@@ -1741,7 +1741,7 @@
       "candidateModule": "gameplay",
       "confidence": "low",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0070",
@@ -1766,7 +1766,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 8
     },
     {
       "id": "S0071",
@@ -1791,7 +1791,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0072",
@@ -1816,7 +1816,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0073",
@@ -1841,7 +1841,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0074",
@@ -1865,7 +1865,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 2,
       "refsInCount": 10
     },
     {
@@ -1969,7 +1969,7 @@
       "inferredRole": "ui-dom",
       "candidateModule": "ui",
       "confidence": "low",
-      "refsOutCount": 12,
+      "refsOutCount": 21,
       "refsInCount": 1
     },
     {
@@ -1996,7 +1996,7 @@
       "inferredRole": "ui-dom",
       "candidateModule": "ui",
       "confidence": "low",
-      "refsOutCount": 5,
+      "refsOutCount": 12,
       "refsInCount": 1
     },
     {
@@ -2023,7 +2023,7 @@
       "inferredRole": "ui-dom",
       "candidateModule": "ui",
       "confidence": "low",
-      "refsOutCount": 2,
+      "refsOutCount": 3,
       "refsInCount": 3
     },
     {
@@ -2073,7 +2073,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 1,
+      "refsOutCount": 2,
       "refsInCount": 2
     },
     {
@@ -2099,7 +2099,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0084",
@@ -2124,7 +2124,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 4
     },
     {
       "id": "S0085",
@@ -2149,7 +2149,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 8
     },
     {
       "id": "S0086",
@@ -2174,7 +2174,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0087",
@@ -2199,7 +2199,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 11
     },
     {
       "id": "S0088",
@@ -2224,7 +2224,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0089",
@@ -2249,7 +2249,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0090",
@@ -2274,7 +2274,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 11
     },
     {
       "id": "S0091",
@@ -2299,7 +2299,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0092",
@@ -2324,7 +2324,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 4
     },
     {
       "id": "S0093",
@@ -2349,7 +2349,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 9
     },
     {
       "id": "S0094",
@@ -2374,7 +2374,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0095",
@@ -2399,7 +2399,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0096",
@@ -2424,7 +2424,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0097",
@@ -2449,7 +2449,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0098",
@@ -2474,7 +2474,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0099",
@@ -2499,7 +2499,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 6
     },
     {
       "id": "S0100",
@@ -2524,7 +2524,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 7
     },
     {
       "id": "S0101",
@@ -2549,7 +2549,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0102",
@@ -2574,7 +2574,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0103",
@@ -2599,7 +2599,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0104",
@@ -2624,7 +2624,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0105",
@@ -2649,7 +2649,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0106",
@@ -2674,7 +2674,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0107",
@@ -2699,7 +2699,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0108",
@@ -2724,7 +2724,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 9
     },
     {
       "id": "S0109",
@@ -2749,7 +2749,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0110",
@@ -2774,7 +2774,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0111",
@@ -2799,7 +2799,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0112",
@@ -2824,7 +2824,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0113",
@@ -2849,7 +2849,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0114",
@@ -2874,7 +2874,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0115",
@@ -2899,7 +2899,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0116",
@@ -2924,7 +2924,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0117",
@@ -2949,7 +2949,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0118",
@@ -2974,7 +2974,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0119",
@@ -2999,7 +2999,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0120",
@@ -3024,7 +3024,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0121",
@@ -3049,7 +3049,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0122",
@@ -3074,7 +3074,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0123",
@@ -3099,7 +3099,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0124",
@@ -3124,7 +3124,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0125",
@@ -3149,7 +3149,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0126",
@@ -3174,7 +3174,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0127",
@@ -3199,7 +3199,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0128",
@@ -3224,7 +3224,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0129",
@@ -3249,7 +3249,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0130",
@@ -3274,7 +3274,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0131",
@@ -3299,7 +3299,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0132",
@@ -3324,7 +3324,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0133",
@@ -3349,7 +3349,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0134",
@@ -3374,7 +3374,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0135",
@@ -3399,7 +3399,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0136",
@@ -3424,7 +3424,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0137",
@@ -3449,7 +3449,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0138",
@@ -3474,7 +3474,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0139",
@@ -3499,7 +3499,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0140",
@@ -3524,7 +3524,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0141",
@@ -3549,7 +3549,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0142",
@@ -3574,7 +3574,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0143",
@@ -3599,7 +3599,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0144",
@@ -3624,7 +3624,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0145",
@@ -3649,7 +3649,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0146",
@@ -3674,7 +3674,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0147",
@@ -3699,7 +3699,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0148",
@@ -3724,7 +3724,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 4
     },
     {
       "id": "S0149",
@@ -3749,7 +3749,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0150",
@@ -3774,7 +3774,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0151",
@@ -3799,7 +3799,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0152",
@@ -3824,7 +3824,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0153",
@@ -3849,7 +3849,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0154",
@@ -3874,7 +3874,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0155",
@@ -3899,7 +3899,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0156",
@@ -3924,7 +3924,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 12
     },
     {
       "id": "S0157",
@@ -3949,7 +3949,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 6
     },
     {
       "id": "S0158",
@@ -3974,7 +3974,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 4
     },
     {
       "id": "S0159",
@@ -3999,7 +3999,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 4
     },
     {
       "id": "S0160",
@@ -4024,7 +4024,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0161",
@@ -4049,7 +4049,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0162",
@@ -4074,7 +4074,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 6
     },
     {
       "id": "S0163",
@@ -4099,7 +4099,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0164",
@@ -4124,7 +4124,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 6
     },
     {
       "id": "S0165",
@@ -4149,7 +4149,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 6
     },
     {
       "id": "S0166",
@@ -4174,7 +4174,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 16
     },
     {
       "id": "S0167",
@@ -4199,7 +4199,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0168",
@@ -4224,7 +4224,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0169",
@@ -4248,7 +4248,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 16,
       "refsInCount": 6
     },
     {
@@ -4399,7 +4399,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 6,
-      "refsInCount": 0
+      "refsInCount": 44
     },
     {
       "id": "S0176",
@@ -4426,7 +4426,7 @@
       "candidateModule": "rendering",
       "confidence": "low",
       "refsOutCount": 1,
-      "refsInCount": 0
+      "refsInCount": 18
     },
     {
       "id": "S0177",
@@ -4452,8 +4452,8 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "medium",
-      "refsOutCount": 8,
-      "refsInCount": 0
+      "refsOutCount": 13,
+      "refsInCount": 212
     },
     {
       "id": "S0178",
@@ -4477,8 +4477,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 3
     },
     {
       "id": "S0179",
@@ -4502,8 +4502,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0180",
@@ -4529,8 +4529,8 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "medium",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 3,
+      "refsInCount": 39
     },
     {
       "id": "S0181",
@@ -4554,8 +4554,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 3
     },
     {
       "id": "S0182",
@@ -4729,8 +4729,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0189",
@@ -4754,8 +4754,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0190",
@@ -4779,7 +4779,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 8,
+      "refsOutCount": 21,
       "refsInCount": 1
     },
     {
@@ -4907,7 +4907,7 @@
       "candidateModule": "loaders",
       "confidence": "low",
       "refsOutCount": 11,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0196",
@@ -4932,7 +4932,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0197",
@@ -4956,8 +4956,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 4,
-      "refsInCount": 0
+      "refsOutCount": 6,
+      "refsInCount": 3
     },
     {
       "id": "S0198",
@@ -4983,7 +4983,7 @@
       "inferredRole": "resource-loading",
       "candidateModule": "loaders",
       "confidence": "low",
-      "refsOutCount": 0,
+      "refsOutCount": 1,
       "refsInCount": 3
     },
     {
@@ -5009,7 +5009,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0200",
@@ -5033,8 +5033,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 3
     },
     {
       "id": "S0201",
@@ -5060,8 +5060,8 @@
       "inferredRole": "resource-loading",
       "candidateModule": "loaders",
       "confidence": "low",
-      "refsOutCount": 1,
-      "refsInCount": 0
+      "refsOutCount": 24,
+      "refsInCount": 12
     },
     {
       "id": "S0202",
@@ -5085,7 +5085,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 3,
       "refsInCount": 0
     },
     {
@@ -5113,7 +5113,7 @@
       "candidateModule": "rendering",
       "confidence": "low",
       "refsOutCount": 9,
-      "refsInCount": 0
+      "refsInCount": 30
     },
     {
       "id": "S0204",
@@ -5139,8 +5139,8 @@
       "inferredRole": "resource-loading",
       "candidateModule": "loaders",
       "confidence": "low",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 7,
+      "refsInCount": 1
     },
     {
       "id": "S0205",
@@ -5164,8 +5164,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 9
     },
     {
       "id": "S0206",
@@ -5189,8 +5189,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 4,
+      "refsInCount": 2
     },
     {
       "id": "S0207",
@@ -5214,8 +5214,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 4,
+      "refsInCount": 1
     },
     {
       "id": "S0208",
@@ -5241,8 +5241,8 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "low",
-      "refsOutCount": 3,
-      "refsInCount": 0
+      "refsOutCount": 83,
+      "refsInCount": 8
     },
     {
       "id": "S0209",
@@ -5266,8 +5266,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 8,
+      "refsInCount": 9
     },
     {
       "id": "S0210",
@@ -5291,8 +5291,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 11
     },
     {
       "id": "S0211",
@@ -5316,8 +5316,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 4
     },
     {
       "id": "S0212",
@@ -5341,8 +5341,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 6
     },
     {
       "id": "S0213",
@@ -5366,8 +5366,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 6
     },
     {
       "id": "S0214",
@@ -5391,8 +5391,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 6
     },
     {
       "id": "S0215",
@@ -5416,8 +5416,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 8
     },
     {
       "id": "S0216",
@@ -5441,8 +5441,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 8
     },
     {
       "id": "S0217",
@@ -5466,8 +5466,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 7
     },
     {
       "id": "S0218",
@@ -5491,8 +5491,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 5
     },
     {
       "id": "S0219",
@@ -5516,8 +5516,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 4
     },
     {
       "id": "S0220",
@@ -5541,8 +5541,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 4
     },
     {
       "id": "S0221",
@@ -5566,8 +5566,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 7
     },
     {
       "id": "S0222",
@@ -5591,7 +5591,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 7,
       "refsInCount": 3
     },
     {
@@ -5616,8 +5616,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0224",
@@ -5641,8 +5641,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 5
     },
     {
       "id": "S0225",
@@ -5666,8 +5666,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 3
     },
     {
       "id": "S0226",
@@ -5693,8 +5693,8 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "low",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 10,
+      "refsInCount": 8
     },
     {
       "id": "S0227",
@@ -5718,8 +5718,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 9
     },
     {
       "id": "S0228",
@@ -5743,8 +5743,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 3
     },
     {
       "id": "S0229",
@@ -5768,8 +5768,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 4
     },
     {
       "id": "S0230",
@@ -5793,8 +5793,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 8
     },
     {
       "id": "S0231",
@@ -5818,8 +5818,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 3
     },
     {
       "id": "S0232",
@@ -5843,8 +5843,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 4
     },
     {
       "id": "S0233",
@@ -5868,8 +5868,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 3
     },
     {
       "id": "S0234",
@@ -5895,8 +5895,8 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "low",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 36,
+      "refsInCount": 3
     },
     {
       "id": "S0235",
@@ -5922,8 +5922,8 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "high",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 46,
+      "refsInCount": 33
     },
     {
       "id": "S0236",
@@ -5947,8 +5947,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 6
     },
     {
       "id": "S0237",
@@ -5972,8 +5972,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 11
     },
     {
       "id": "S0238",
@@ -5997,8 +5997,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0239",
@@ -6022,8 +6022,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0240",
@@ -6047,8 +6047,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 8
     },
     {
       "id": "S0241",
@@ -6072,8 +6072,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 4
     },
     {
       "id": "S0242",
@@ -6097,8 +6097,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 13
     },
     {
       "id": "S0243",
@@ -6122,8 +6122,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0244",
@@ -6147,8 +6147,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0245",
@@ -6174,8 +6174,8 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "low",
-      "refsOutCount": 6,
-      "refsInCount": 0
+      "refsOutCount": 10,
+      "refsInCount": 8
     },
     {
       "id": "S0246",
@@ -6199,7 +6199,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 1,
       "refsInCount": 0
     },
     {
@@ -6225,7 +6225,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0248",
@@ -6250,7 +6250,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0249",
@@ -6274,8 +6274,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0250",
@@ -6299,8 +6299,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 6
     },
     {
       "id": "S0251",
@@ -6324,8 +6324,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 9
     },
     {
       "id": "S0252",
@@ -6349,8 +6349,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 4
     },
     {
       "id": "S0253",
@@ -6374,8 +6374,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 5
     },
     {
       "id": "S0254",
@@ -6399,8 +6399,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0255",
@@ -6424,8 +6424,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0256",
@@ -6449,8 +6449,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0257",
@@ -6474,8 +6474,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0258",
@@ -6499,8 +6499,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0259",
@@ -6525,7 +6525,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0260",
@@ -6550,7 +6550,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0261",
@@ -6575,7 +6575,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 6
     },
     {
       "id": "S0262",
@@ -6600,7 +6600,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0263",
@@ -6627,8 +6627,8 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "high",
-      "refsOutCount": 1,
-      "refsInCount": 0
+      "refsOutCount": 59,
+      "refsInCount": 16
     },
     {
       "id": "S0264",
@@ -6652,7 +6652,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 4,
       "refsInCount": 0
     },
     {
@@ -6677,8 +6677,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 11
     },
     {
       "id": "S0266",
@@ -6702,8 +6702,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 9
     },
     {
       "id": "S0267",
@@ -6727,8 +6727,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 3
     },
     {
       "id": "S0268",
@@ -6752,8 +6752,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 9
     },
     {
       "id": "S0269",
@@ -6777,8 +6777,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 6
     },
     {
       "id": "S0270",
@@ -6802,8 +6802,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 6
     },
     {
       "id": "S0271",
@@ -6827,8 +6827,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0272",
@@ -6852,8 +6852,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 3
     },
     {
       "id": "S0273",
@@ -6877,8 +6877,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 3
     },
     {
       "id": "S0274",
@@ -6902,8 +6902,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 3
     },
     {
       "id": "S0275",
@@ -6927,8 +6927,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 3
     },
     {
       "id": "S0276",
@@ -6952,8 +6952,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 3
     },
     {
       "id": "S0277",
@@ -6977,8 +6977,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 3
     },
     {
       "id": "S0278",
@@ -7002,8 +7002,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 67,
+      "refsInCount": 5
     },
     {
       "id": "S0279",
@@ -7028,7 +7028,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0280",
@@ -7053,7 +7053,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 8
     },
     {
       "id": "S0281",
@@ -7078,7 +7078,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 4
     },
     {
       "id": "S0282",
@@ -7127,8 +7127,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 29,
-      "refsInCount": 0
+      "refsOutCount": 64,
+      "refsInCount": 41
     },
     {
       "id": "S0284",
@@ -7152,8 +7152,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 16
     },
     {
       "id": "S0285",
@@ -7177,7 +7177,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 2,
       "refsInCount": 0
     },
     {
@@ -7203,7 +7203,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0287",
@@ -7229,8 +7229,8 @@
       "inferredRole": "resource-loading",
       "candidateModule": "loaders",
       "confidence": "low",
-      "refsOutCount": 1,
-      "refsInCount": 0
+      "refsOutCount": 8,
+      "refsInCount": 6
     },
     {
       "id": "S0288",
@@ -7254,8 +7254,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 3,
+      "refsInCount": 4
     },
     {
       "id": "S0289",
@@ -7279,8 +7279,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 20
     },
     {
       "id": "S0290",
@@ -7304,8 +7304,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 4
     },
     {
       "id": "S0291",
@@ -7330,7 +7330,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0292",
@@ -7356,8 +7356,8 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "low",
-      "refsOutCount": 19,
-      "refsInCount": 0
+      "refsOutCount": 47,
+      "refsInCount": 32
     },
     {
       "id": "S0293",
@@ -7381,8 +7381,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0294",
@@ -7406,8 +7406,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0295",
@@ -7431,8 +7431,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 22
     },
     {
       "id": "S0296",
@@ -7457,7 +7457,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0297",
@@ -7481,8 +7481,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 12
     },
     {
       "id": "S0298",
@@ -7506,8 +7506,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 3
     },
     {
       "id": "S0299",
@@ -7531,8 +7531,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 6
     },
     {
       "id": "S0300",
@@ -7556,8 +7556,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 13
     },
     {
       "id": "S0301",
@@ -7581,8 +7581,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 5
     },
     {
       "id": "S0302",
@@ -7606,8 +7606,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 18
     },
     {
       "id": "S0303",
@@ -7633,8 +7633,8 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "low",
-      "refsOutCount": 2,
-      "refsInCount": 0
+      "refsOutCount": 96,
+      "refsInCount": 21
     },
     {
       "id": "S0304",
@@ -7658,8 +7658,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0305",
@@ -7683,8 +7683,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 7
     },
     {
       "id": "S0306",
@@ -7708,8 +7708,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 4
     },
     {
       "id": "S0307",
@@ -7733,8 +7733,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0308",
@@ -7758,8 +7758,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 4
     },
     {
       "id": "S0309",
@@ -7783,8 +7783,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 4
     },
     {
       "id": "S0310",
@@ -7808,8 +7808,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 4
     },
     {
       "id": "S0311",
@@ -7833,8 +7833,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 3
     },
     {
       "id": "S0312",
@@ -7858,8 +7858,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 4
     },
     {
       "id": "S0313",
@@ -7883,8 +7883,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0314",
@@ -7908,8 +7908,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 4
     },
     {
       "id": "S0315",
@@ -7935,8 +7935,8 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "low",
-      "refsOutCount": 4,
-      "refsInCount": 0
+      "refsOutCount": 29,
+      "refsInCount": 31
     },
     {
       "id": "S0316",
@@ -7962,7 +7962,7 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "low",
-      "refsOutCount": 0,
+      "refsOutCount": 4,
       "refsInCount": 1
     },
     {
@@ -7987,7 +7987,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 1,
+      "refsOutCount": 25,
       "refsInCount": 4
     },
     {
@@ -8012,7 +8012,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 5,
       "refsInCount": 4
     },
     {
@@ -8142,7 +8142,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 2,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0324",
@@ -8167,7 +8167,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0325",
@@ -8192,7 +8192,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0326",
@@ -8218,8 +8218,8 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "low",
-      "refsOutCount": 2,
-      "refsInCount": 0
+      "refsOutCount": 5,
+      "refsInCount": 19
     },
     {
       "id": "S0327",
@@ -8243,8 +8243,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 5,
+      "refsInCount": 3
     },
     {
       "id": "S0328",
@@ -8268,8 +8268,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 8
     },
     {
       "id": "S0329",
@@ -8293,8 +8293,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0330",
@@ -8318,8 +8318,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0331",
@@ -8345,8 +8345,8 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "low",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 18,
+      "refsInCount": 14
     },
     {
       "id": "S0332",
@@ -8371,7 +8371,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 6
     },
     {
       "id": "S0333",
@@ -8396,7 +8396,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 6
     },
     {
       "id": "S0334",
@@ -8423,8 +8423,8 @@
       "inferredRole": "webgl-renderer",
       "candidateModule": "rendering",
       "confidence": "low",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 19,
+      "refsInCount": 1
     },
     {
       "id": "S0335",
@@ -8448,8 +8448,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0336",
@@ -8476,8 +8476,8 @@
       "inferredRole": "webgl-renderer",
       "candidateModule": "rendering",
       "confidence": "low",
-      "refsOutCount": 2,
-      "refsInCount": 0
+      "refsOutCount": 8,
+      "refsInCount": 1
     },
     {
       "id": "S0337",
@@ -8501,8 +8501,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 15
     },
     {
       "id": "S0338",
@@ -8527,7 +8527,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0339",
@@ -8551,8 +8551,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 9,
+      "refsInCount": 3
     },
     {
       "id": "S0340",
@@ -8576,8 +8576,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 3,
+      "refsInCount": 3
     },
     {
       "id": "S0341",
@@ -8601,8 +8601,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0342",
@@ -8626,8 +8626,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0343",
@@ -8651,8 +8651,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0344",
@@ -8676,8 +8676,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0345",
@@ -8701,8 +8701,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0346",
@@ -8726,8 +8726,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 4
     },
     {
       "id": "S0347",
@@ -8751,8 +8751,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 3
     },
     {
       "id": "S0348",
@@ -8776,8 +8776,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0349",
@@ -8801,8 +8801,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 3
     },
     {
       "id": "S0350",
@@ -8829,8 +8829,8 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "medium",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 28,
+      "refsInCount": 1
     },
     {
       "id": "S0351",
@@ -8854,8 +8854,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0352",
@@ -8879,8 +8879,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 3,
+      "refsInCount": 3
     },
     {
       "id": "S0353",
@@ -8904,8 +8904,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0354",
@@ -8929,8 +8929,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0355",
@@ -8956,8 +8956,8 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "low",
-      "refsOutCount": 1,
-      "refsInCount": 0
+      "refsOutCount": 11,
+      "refsInCount": 1
     },
     {
       "id": "S0356",
@@ -8981,8 +8981,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 5
     },
     {
       "id": "S0357",
@@ -9006,8 +9006,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 6
     },
     {
       "id": "S0358",
@@ -9031,8 +9031,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0359",
@@ -9057,7 +9057,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 4
     },
     {
       "id": "S0360",
@@ -9081,8 +9081,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0361",
@@ -9106,8 +9106,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0362",
@@ -9131,8 +9131,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 5
     },
     {
       "id": "S0363",
@@ -9156,8 +9156,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 5
     },
     {
       "id": "S0364",
@@ -9183,8 +9183,8 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "medium",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 33,
+      "refsInCount": 4
     },
     {
       "id": "S0365",
@@ -9208,8 +9208,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 3
     },
     {
       "id": "S0366",
@@ -9233,8 +9233,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0367",
@@ -9258,8 +9258,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0368",
@@ -9285,8 +9285,8 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "low",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 6,
+      "refsInCount": 7
     },
     {
       "id": "S0369",
@@ -9310,8 +9310,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 7
     },
     {
       "id": "S0370",
@@ -9335,8 +9335,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0371",
@@ -9360,8 +9360,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 4
     },
     {
       "id": "S0372",
@@ -9387,8 +9387,8 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "low",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 19,
+      "refsInCount": 3
     },
     {
       "id": "S0373",
@@ -9412,8 +9412,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 2,
+      "refsInCount": 1
     },
     {
       "id": "S0374",
@@ -9437,8 +9437,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0375",
@@ -9462,8 +9462,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 3
     },
     {
       "id": "S0376",
@@ -9487,8 +9487,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 4
     },
     {
       "id": "S0377",
@@ -9512,8 +9512,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 4
     },
     {
       "id": "S0378",
@@ -9539,8 +9539,8 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "low",
-      "refsOutCount": 2,
-      "refsInCount": 0
+      "refsOutCount": 16,
+      "refsInCount": 1
     },
     {
       "id": "S0379",
@@ -9566,7 +9566,7 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "low",
-      "refsOutCount": 0,
+      "refsOutCount": 3,
       "refsInCount": 2
     },
     {
@@ -9591,8 +9591,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 6,
+      "refsInCount": 2
     },
     {
       "id": "S0381",
@@ -9616,8 +9616,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0382",
@@ -9641,8 +9641,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 6,
+      "refsInCount": 1
     },
     {
       "id": "S0383",
@@ -9666,8 +9666,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 8,
+      "refsInCount": 1
     },
     {
       "id": "S0384",
@@ -9691,8 +9691,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 16,
+      "refsInCount": 1
     },
     {
       "id": "S0385",
@@ -9716,8 +9716,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0386",
@@ -9741,8 +9741,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 1,
-      "refsInCount": 0
+      "refsOutCount": 13,
+      "refsInCount": 1
     },
     {
       "id": "S0387",
@@ -9766,8 +9766,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 4,
+      "refsInCount": 8
     },
     {
       "id": "S0388",
@@ -9791,8 +9791,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 6,
+      "refsInCount": 2
     },
     {
       "id": "S0389",
@@ -9816,8 +9816,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0390",
@@ -9841,8 +9841,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 5,
+      "refsInCount": 8
     },
     {
       "id": "S0391",
@@ -9866,8 +9866,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 1,
-      "refsInCount": 0
+      "refsOutCount": 6,
+      "refsInCount": 8
     },
     {
       "id": "S0392",
@@ -9891,8 +9891,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 2,
+      "refsInCount": 1
     },
     {
       "id": "S0393",
@@ -9916,8 +9916,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0394",
@@ -9992,7 +9992,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 4
     },
     {
       "id": "S0397",
@@ -10016,8 +10016,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 7,
+      "refsInCount": 1
     },
     {
       "id": "S0398",
@@ -10041,8 +10041,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0399",
@@ -10066,8 +10066,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0400",
@@ -10091,8 +10091,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 5,
-      "refsInCount": 0
+      "refsOutCount": 15,
+      "refsInCount": 10
     },
     {
       "id": "S0401",
@@ -10116,7 +10116,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 5,
       "refsInCount": 0
     },
     {
@@ -10141,7 +10141,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 1,
       "refsInCount": 5
     },
     {
@@ -10166,7 +10166,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 5,
+      "refsOutCount": 6,
       "refsInCount": 0
     },
     {
@@ -10191,7 +10191,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 1,
       "refsInCount": 1
     },
     {
@@ -10241,7 +10241,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 1,
       "refsInCount": 1
     },
     {
@@ -10291,8 +10291,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 2,
+      "refsInCount": 1
     },
     {
       "id": "S0409",
@@ -10316,8 +10316,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 2,
+      "refsInCount": 2
     },
     {
       "id": "S0410",
@@ -10341,7 +10341,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 2,
       "refsInCount": 0
     },
     {
@@ -10366,7 +10366,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 1,
       "refsInCount": 5
     },
     {
@@ -10391,7 +10391,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 5,
+      "refsOutCount": 6,
       "refsInCount": 0
     },
     {
@@ -10416,7 +10416,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 1,
       "refsInCount": 1
     },
     {
@@ -10466,8 +10466,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 2,
+      "refsInCount": 2
     },
     {
       "id": "S0416",
@@ -10491,8 +10491,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 3
     },
     {
       "id": "S0417",
@@ -10516,8 +10516,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0418",
@@ -10541,8 +10541,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0419",
@@ -10568,8 +10568,8 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "low",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 13,
+      "refsInCount": 2
     },
     {
       "id": "S0420",
@@ -10593,8 +10593,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0421",
@@ -10618,8 +10618,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 5
     },
     {
       "id": "S0422",
@@ -10643,8 +10643,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 3
     },
     {
       "id": "S0423",
@@ -10670,8 +10670,8 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "low",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 31,
+      "refsInCount": 1
     },
     {
       "id": "S0424",
@@ -10695,8 +10695,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 2,
+      "refsInCount": 2
     },
     {
       "id": "S0425",
@@ -10720,8 +10720,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0426",
@@ -10745,8 +10745,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 2,
+      "refsInCount": 1
     },
     {
       "id": "S0427",
@@ -10770,8 +10770,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 4,
+      "refsInCount": 2
     },
     {
       "id": "S0428",
@@ -10795,8 +10795,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0429",
@@ -10820,8 +10820,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0430",
@@ -10846,7 +10846,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0431",
@@ -10871,7 +10871,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0432",
@@ -10896,7 +10896,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0433",
@@ -10920,8 +10920,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0434",
@@ -10945,8 +10945,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0435",
@@ -10970,8 +10970,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0436",
@@ -10995,8 +10995,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0437",
@@ -11020,8 +11020,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0438",
@@ -11045,8 +11045,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 4,
+      "refsInCount": 1
     },
     {
       "id": "S0439",
@@ -11071,7 +11071,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0440",
@@ -11097,8 +11097,8 @@
       "inferredRole": "resource-loading",
       "candidateModule": "loaders",
       "confidence": "low",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0441",
@@ -11124,8 +11124,8 @@
       "inferredRole": "resource-loading",
       "candidateModule": "loaders",
       "confidence": "low",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 3,
+      "refsInCount": 22
     },
     {
       "id": "S0442",
@@ -11149,7 +11149,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 22,
       "refsInCount": 0
     },
     {
@@ -11176,7 +11176,7 @@
       "inferredRole": "resource-loading",
       "candidateModule": "loaders",
       "confidence": "low",
-      "refsOutCount": 1,
+      "refsOutCount": 41,
       "refsInCount": 2
     },
     {
@@ -11203,7 +11203,7 @@
       "inferredRole": "resource-loading",
       "candidateModule": "loaders",
       "confidence": "low",
-      "refsOutCount": 0,
+      "refsOutCount": 12,
       "refsInCount": 1
     },
     {
@@ -11308,7 +11308,7 @@
       "candidateModule": "loaders",
       "confidence": "low",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 41
     },
     {
       "id": "S0449",
@@ -11332,8 +11332,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 22,
+      "refsInCount": 75
     },
     {
       "id": "S0450",
@@ -11357,8 +11357,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 13,
-      "refsInCount": 0
+      "refsOutCount": 127,
+      "refsInCount": 10
     },
     {
       "id": "S0451",
@@ -11382,7 +11382,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 1,
+      "refsOutCount": 23,
       "refsInCount": 0
     },
     {
@@ -11408,7 +11408,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 4
     },
     {
       "id": "S0453",
@@ -11432,8 +11432,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 7
     },
     {
       "id": "S0454",
@@ -11457,8 +11457,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0455",
@@ -11484,7 +11484,7 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "medium",
-      "refsOutCount": 6,
+      "refsOutCount": 32,
       "refsInCount": 1
     },
     {
@@ -11591,7 +11591,7 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "low",
-      "refsOutCount": 0,
+      "refsOutCount": 2,
       "refsInCount": 1
     },
     {
@@ -11618,7 +11618,7 @@
       "inferredRole": "resource-loading",
       "candidateModule": "loaders",
       "confidence": "low",
-      "refsOutCount": 0,
+      "refsOutCount": 1,
       "refsInCount": 1
     },
     {
@@ -11644,7 +11644,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 6
     },
     {
       "id": "S0462",
@@ -11669,7 +11669,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0463",
@@ -11694,7 +11694,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 6
     },
     {
       "id": "S0464",
@@ -11718,8 +11718,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 3
     },
     {
       "id": "S0465",
@@ -11743,8 +11743,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0466",
@@ -11769,7 +11769,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0467",
@@ -11794,7 +11794,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0468",
@@ -11819,7 +11819,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0469",
@@ -11844,7 +11844,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0470",
@@ -11869,7 +11869,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 7
     },
     {
       "id": "S0471",
@@ -11893,8 +11893,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 6
     },
     {
       "id": "S0472",
@@ -11918,8 +11918,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 22,
+      "refsInCount": 2
     },
     {
       "id": "S0473",
@@ -11943,8 +11943,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0474",
@@ -11971,8 +11971,8 @@
       "inferredRole": "webgl-renderer",
       "candidateModule": "rendering",
       "confidence": "low",
-      "refsOutCount": 13,
-      "refsInCount": 0
+      "refsOutCount": 50,
+      "refsInCount": 3
     },
     {
       "id": "S0475",
@@ -11996,7 +11996,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 10,
       "refsInCount": 1
     },
     {
@@ -12023,7 +12023,7 @@
       "inferredRole": "resource-loading",
       "candidateModule": "loaders",
       "confidence": "low",
-      "refsOutCount": 0,
+      "refsOutCount": 1,
       "refsInCount": 2
     },
     {
@@ -12073,7 +12073,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 1,
+      "refsOutCount": 5,
       "refsInCount": 1
     },
     {
@@ -12100,7 +12100,7 @@
       "inferredRole": "resource-loading",
       "candidateModule": "loaders",
       "confidence": "low",
-      "refsOutCount": 1,
+      "refsOutCount": 2,
       "refsInCount": 2
     },
     {
@@ -12127,7 +12127,7 @@
       "inferredRole": "resource-loading",
       "candidateModule": "loaders",
       "confidence": "low",
-      "refsOutCount": 1,
+      "refsOutCount": 2,
       "refsInCount": 2
     },
     {
@@ -12179,7 +12179,7 @@
       "inferredRole": "resource-loading",
       "candidateModule": "loaders",
       "confidence": "low",
-      "refsOutCount": 0,
+      "refsOutCount": 2,
       "refsInCount": 1
     },
     {
@@ -12232,7 +12232,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 1,
+      "refsOutCount": 3,
       "refsInCount": 1
     },
     {
@@ -12313,7 +12313,7 @@
       "inferredRole": "resource-loading",
       "candidateModule": "loaders",
       "confidence": "low",
-      "refsOutCount": 0,
+      "refsOutCount": 4,
       "refsInCount": 1
     },
     {
@@ -12363,8 +12363,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0490",
@@ -12388,8 +12388,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0491",
@@ -12413,8 +12413,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0492",
@@ -12438,8 +12438,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0493",
@@ -12463,8 +12463,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0494",
@@ -12489,7 +12489,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0495",
@@ -12514,7 +12514,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0496",
@@ -12539,7 +12539,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0497",
@@ -12564,7 +12564,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0498",
@@ -12589,7 +12589,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0499",
@@ -12613,7 +12613,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 2,
       "refsInCount": 6
     },
     {
@@ -12688,7 +12688,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 2,
       "refsInCount": 4
     },
     {
@@ -12813,7 +12813,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 4,
+      "refsOutCount": 6,
       "refsInCount": 1
     },
     {
@@ -12838,7 +12838,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 4,
+      "refsOutCount": 6,
       "refsInCount": 1
     },
     {
@@ -12865,7 +12865,7 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "low",
-      "refsOutCount": 4,
+      "refsOutCount": 6,
       "refsInCount": 1
     },
     {
@@ -13090,7 +13090,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 3,
       "refsInCount": 1
     },
     {
@@ -13115,7 +13115,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 1,
       "refsInCount": 1
     },
     {
@@ -13140,7 +13140,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 1,
       "refsInCount": 1
     },
     {
@@ -13165,7 +13165,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 1,
       "refsInCount": 1
     },
     {
@@ -13592,7 +13592,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 3,
+      "refsOutCount": 4,
       "refsInCount": 1
     },
     {
@@ -13617,7 +13617,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 3,
+      "refsOutCount": 4,
       "refsInCount": 1
     },
     {
@@ -13642,7 +13642,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 3,
+      "refsOutCount": 4,
       "refsInCount": 1
     },
     {
@@ -13667,7 +13667,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 3,
+      "refsOutCount": 4,
       "refsInCount": 1
     },
     {
@@ -13718,7 +13718,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 1,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0544",
@@ -13743,7 +13743,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 1,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0545",
@@ -13768,7 +13768,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0546",
@@ -13793,7 +13793,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0547",
@@ -13842,7 +13842,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 2,
+      "refsOutCount": 8,
       "refsInCount": 1
     },
     {
@@ -13920,7 +13920,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0552",
@@ -13945,7 +13945,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0553",
@@ -13994,7 +13994,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 1,
       "refsInCount": 2
     },
     {
@@ -14019,7 +14019,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 5,
+      "refsOutCount": 7,
       "refsInCount": 1
     },
     {
@@ -14119,7 +14119,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 1,
       "refsInCount": 4
     },
     {
@@ -14396,7 +14396,7 @@
       "inferredRole": "webgl-renderer",
       "candidateModule": "rendering",
       "confidence": "low",
-      "refsOutCount": 2,
+      "refsOutCount": 4,
       "refsInCount": 1
     },
     {
@@ -14649,7 +14649,7 @@
       "inferredRole": "resource-loading",
       "candidateModule": "loaders",
       "confidence": "medium",
-      "refsOutCount": 30,
+      "refsOutCount": 35,
       "refsInCount": 1
     },
     {
@@ -14675,7 +14675,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0582",
@@ -14701,8 +14701,8 @@
       "inferredRole": "gameplay-geometry",
       "candidateModule": "gameplay",
       "confidence": "low",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0583",
@@ -14726,8 +14726,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 2,
+      "refsInCount": 1
     },
     {
       "id": "S0584",
@@ -14753,7 +14753,7 @@
       "inferredRole": "resource-loading",
       "candidateModule": "loaders",
       "confidence": "low",
-      "refsOutCount": 3,
+      "refsOutCount": 9,
       "refsInCount": 1
     },
     {
@@ -14903,7 +14903,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 14,
       "refsInCount": 1
     },
     {
@@ -14928,7 +14928,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 2,
       "refsInCount": 1
     },
     {
@@ -15006,7 +15006,7 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "low",
-      "refsOutCount": 5,
+      "refsOutCount": 13,
       "refsInCount": 1
     },
     {
@@ -15082,7 +15082,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0598",
@@ -15109,7 +15109,7 @@
       "candidateModule": "loaders",
       "confidence": "low",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0599",
@@ -15137,7 +15137,7 @@
       "inferredRole": "webgl-renderer",
       "candidateModule": "rendering",
       "confidence": "low",
-      "refsOutCount": 0,
+      "refsOutCount": 18,
       "refsInCount": 1
     },
     {
@@ -15190,7 +15190,7 @@
       "inferredRole": "resource-loading",
       "candidateModule": "loaders",
       "confidence": "medium",
-      "refsOutCount": 1,
+      "refsOutCount": 7,
       "refsInCount": 1
     },
     {
@@ -15218,7 +15218,7 @@
       "inferredRole": "webgl-renderer",
       "candidateModule": "rendering",
       "confidence": "medium",
-      "refsOutCount": 11,
+      "refsOutCount": 23,
       "refsInCount": 1
     },
     {
@@ -15271,7 +15271,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0605",
@@ -15298,7 +15298,7 @@
       "candidateModule": "loaders",
       "confidence": "low",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0606",
@@ -15324,8 +15324,8 @@
       "inferredRole": "resource-loading",
       "candidateModule": "loaders",
       "confidence": "low",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 6,
+      "refsInCount": 1
     },
     {
       "id": "S0607",
@@ -15353,8 +15353,8 @@
       "inferredRole": "webgl-renderer",
       "candidateModule": "rendering",
       "confidence": "low",
-      "refsOutCount": 1,
-      "refsInCount": 0
+      "refsOutCount": 29,
+      "refsInCount": 1
     },
     {
       "id": "S0608",
@@ -15378,8 +15378,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 7
     },
     {
       "id": "S0609",
@@ -15403,8 +15403,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0610",
@@ -15431,7 +15431,7 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "medium",
-      "refsOutCount": 1,
+      "refsOutCount": 9,
       "refsInCount": 1
     },
     {
@@ -15489,8 +15489,8 @@
       "inferredRole": "webgl-renderer",
       "candidateModule": "rendering",
       "confidence": "medium",
-      "refsOutCount": 35,
-      "refsInCount": 0
+      "refsOutCount": 53,
+      "refsInCount": 1
     },
     {
       "id": "S0613",
@@ -15515,7 +15515,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0614",
@@ -15540,7 +15540,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0615",
@@ -15565,7 +15565,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0616",
@@ -15590,7 +15590,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0617",
@@ -15615,7 +15615,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0618",
@@ -15640,7 +15640,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0619",
@@ -15664,8 +15664,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 2,
+      "refsInCount": 1
     },
     {
       "id": "S0620",
@@ -15689,8 +15689,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 5,
+      "refsInCount": 2
     },
     {
       "id": "S0621",
@@ -15715,7 +15715,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0622",
@@ -15740,7 +15740,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0623",
@@ -15765,7 +15765,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 5
     },
     {
       "id": "S0624",
@@ -15789,7 +15789,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 1,
       "refsInCount": 0
     },
     {
@@ -15816,7 +15816,7 @@
       "inferredRole": "network-ranking",
       "candidateModule": "services",
       "confidence": "medium",
-      "refsOutCount": 0,
+      "refsOutCount": 9,
       "refsInCount": 3
     },
     {
@@ -15842,7 +15842,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 1,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0627",
@@ -15866,8 +15866,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 1,
-      "refsInCount": 0
+      "refsOutCount": 11,
+      "refsInCount": 2
     },
     {
       "id": "S0628",
@@ -15891,8 +15891,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 1,
-      "refsInCount": 0
+      "refsOutCount": 2,
+      "refsInCount": 1
     },
     {
       "id": "S0629",
@@ -15916,7 +15916,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 6,
       "refsInCount": 19
     },
     {
@@ -15942,7 +15942,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0631",
@@ -15967,7 +15967,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0632",
@@ -15993,8 +15993,8 @@
       "inferredRole": "resource-loading",
       "candidateModule": "loaders",
       "confidence": "low",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0633",
@@ -16020,8 +16020,8 @@
       "inferredRole": "resource-loading",
       "candidateModule": "loaders",
       "confidence": "low",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0634",
@@ -16047,8 +16047,8 @@
       "inferredRole": "resource-loading",
       "candidateModule": "loaders",
       "confidence": "low",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0635",
@@ -16076,8 +16076,8 @@
       "inferredRole": "webgl-renderer",
       "candidateModule": "rendering",
       "confidence": "low",
-      "refsOutCount": 17,
-      "refsInCount": 0
+      "refsOutCount": 53,
+      "refsInCount": 1
     },
     {
       "id": "S0636",
@@ -16101,8 +16101,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 68
     },
     {
       "id": "S0637",
@@ -16126,8 +16126,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 4,
+      "refsInCount": 16
     },
     {
       "id": "S0638",
@@ -16152,7 +16152,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 36
     },
     {
       "id": "S0639",
@@ -16177,7 +16177,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 30
     },
     {
       "id": "S0640",
@@ -16202,7 +16202,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 11
     },
     {
       "id": "S0641",
@@ -16227,7 +16227,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 12
     },
     {
       "id": "S0642",
@@ -16252,7 +16252,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0643",
@@ -16277,7 +16277,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 4
     },
     {
       "id": "S0644",
@@ -16303,8 +16303,8 @@
       "inferredRole": "resource-loading",
       "candidateModule": "loaders",
       "confidence": "low",
-      "refsOutCount": 9,
-      "refsInCount": 0
+      "refsOutCount": 47,
+      "refsInCount": 1
     },
     {
       "id": "S0645",
@@ -16328,8 +16328,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0646",
@@ -16353,7 +16353,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 3,
       "refsInCount": 2
     },
     {
@@ -16379,7 +16379,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0648",
@@ -16404,7 +16404,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0649",
@@ -16429,7 +16429,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0650",
@@ -16454,7 +16454,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0651",
@@ -16478,8 +16478,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 5,
-      "refsInCount": 0
+      "refsOutCount": 18,
+      "refsInCount": 2
     },
     {
       "id": "S0652",
@@ -16506,8 +16506,8 @@
       "inferredRole": "resource-loading",
       "candidateModule": "loaders",
       "confidence": "low",
-      "refsOutCount": 35,
-      "refsInCount": 0
+      "refsOutCount": 171,
+      "refsInCount": 1
     },
     {
       "id": "S0653",
@@ -16532,7 +16532,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 18
     },
     {
       "id": "S0654",
@@ -16557,7 +16557,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 6
     },
     {
       "id": "S0655",
@@ -16582,7 +16582,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0656",
@@ -16607,7 +16607,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0657",
@@ -16632,7 +16632,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 5
     },
     {
       "id": "S0658",
@@ -16658,7 +16658,7 @@
       "inferredRole": "gameplay-geometry",
       "candidateModule": "gameplay",
       "confidence": "low",
-      "refsOutCount": 0,
+      "refsOutCount": 2,
       "refsInCount": 2
     },
     {
@@ -16683,8 +16683,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 5,
-      "refsInCount": 0
+      "refsOutCount": 27,
+      "refsInCount": 2
     },
     {
       "id": "S0660",
@@ -16709,7 +16709,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 9,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0661",
@@ -16734,7 +16734,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0662",
@@ -16759,7 +16759,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0663",
@@ -16784,7 +16784,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0664",
@@ -16808,8 +16808,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 6
     },
     {
       "id": "S0665",
@@ -16834,7 +16834,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0666",
@@ -16859,7 +16859,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 5
     },
     {
       "id": "S0667",
@@ -16883,8 +16883,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 7,
-      "refsInCount": 0
+      "refsOutCount": 14,
+      "refsInCount": 2
     },
     {
       "id": "S0668",
@@ -16909,7 +16909,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0669",
@@ -16934,7 +16934,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 6
     },
     {
       "id": "S0670",
@@ -16959,7 +16959,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0671",
@@ -16984,7 +16984,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 4
     },
     {
       "id": "S0672",
@@ -17010,8 +17010,8 @@
       "inferredRole": "gameplay-geometry",
       "candidateModule": "gameplay",
       "confidence": "low",
-      "refsOutCount": 13,
-      "refsInCount": 0
+      "refsOutCount": 68,
+      "refsInCount": 1
     },
     {
       "id": "S0673",
@@ -17035,8 +17035,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 5
     },
     {
       "id": "S0674",
@@ -17060,7 +17060,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 5,
       "refsInCount": 12
     },
     {
@@ -17085,8 +17085,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 13,
-      "refsInCount": 0
+      "refsOutCount": 17,
+      "refsInCount": 1
     },
     {
       "id": "S0676",
@@ -17111,7 +17111,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0677",
@@ -17136,7 +17136,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0678",
@@ -17160,8 +17160,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 3
     },
     {
       "id": "S0679",
@@ -17186,7 +17186,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 7
     },
     {
       "id": "S0680",
@@ -17235,8 +17235,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 36,
-      "refsInCount": 0
+      "refsOutCount": 49,
+      "refsInCount": 1
     },
     {
       "id": "S0682",
@@ -17261,7 +17261,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0683",
@@ -17286,7 +17286,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0684",
@@ -17311,7 +17311,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0685",
@@ -17336,7 +17336,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 5
     },
     {
       "id": "S0686",
@@ -17361,7 +17361,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0687",
@@ -17387,8 +17387,8 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "low",
-      "refsOutCount": 22,
-      "refsInCount": 0
+      "refsOutCount": 83,
+      "refsInCount": 1
     },
     {
       "id": "S0688",
@@ -17413,7 +17413,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 5
     },
     {
       "id": "S0689",
@@ -17438,7 +17438,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0690",
@@ -17463,7 +17463,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0691",
@@ -17489,8 +17489,8 @@
       "inferredRole": "three-math",
       "candidateModule": "rendering",
       "confidence": "low",
-      "refsOutCount": 9,
-      "refsInCount": 0
+      "refsOutCount": 39,
+      "refsInCount": 1
     },
     {
       "id": "S0692",
@@ -17515,7 +17515,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0693",
@@ -17540,7 +17540,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 6
     },
     {
       "id": "S0694",
@@ -17565,7 +17565,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0695",
@@ -17590,7 +17590,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 7
     },
     {
       "id": "S0696",
@@ -17615,7 +17615,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 4
     },
     {
       "id": "S0697",
@@ -17640,7 +17640,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0698",
@@ -17667,8 +17667,8 @@
       "inferredRole": "resource-loading",
       "candidateModule": "loaders",
       "confidence": "low",
-      "refsOutCount": 88,
-      "refsInCount": 0
+      "refsOutCount": 213,
+      "refsInCount": 1
     },
     {
       "id": "S0699",
@@ -17695,7 +17695,7 @@
       "candidateModule": "loaders",
       "confidence": "low",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 6
     },
     {
       "id": "S0700",
@@ -17722,7 +17722,7 @@
       "candidateModule": "loaders",
       "confidence": "low",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0701",
@@ -17747,7 +17747,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0702",
@@ -17772,7 +17772,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0703",
@@ -17797,7 +17797,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 5
     },
     {
       "id": "S0704",
@@ -17824,8 +17824,8 @@
       "inferredRole": "audio",
       "candidateModule": "audio",
       "confidence": "medium",
-      "refsOutCount": 10,
-      "refsInCount": 0
+      "refsOutCount": 27,
+      "refsInCount": 1
     },
     {
       "id": "S0705",
@@ -17850,7 +17850,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 4,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0706",
@@ -17877,8 +17877,8 @@
       "inferredRole": "audio",
       "candidateModule": "audio",
       "confidence": "high",
-      "refsOutCount": 9,
-      "refsInCount": 0
+      "refsOutCount": 12,
+      "refsInCount": 1
     },
     {
       "id": "S0707",
@@ -17906,7 +17906,7 @@
       "candidateModule": "storage",
       "confidence": "low",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0708",
@@ -17934,7 +17934,7 @@
       "candidateModule": "storage",
       "confidence": "low",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0709",
@@ -17962,7 +17962,7 @@
       "candidateModule": "storage",
       "confidence": "low",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0710",
@@ -17987,7 +17987,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 6
     },
     {
       "id": "S0711",
@@ -18011,8 +18011,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 5,
+      "refsInCount": 1
     },
     {
       "id": "S0712",
@@ -18039,7 +18039,7 @@
       "candidateModule": "storage",
       "confidence": "low",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0713",
@@ -18066,7 +18066,7 @@
       "candidateModule": "storage",
       "confidence": "low",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0714",
@@ -18090,7 +18090,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 3,
       "refsInCount": 5
     },
     {
@@ -18116,7 +18116,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0716",
@@ -18140,8 +18140,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 4,
+      "refsInCount": 4
     },
     {
       "id": "S0717",
@@ -18165,7 +18165,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 1,
+      "refsOutCount": 7,
       "refsInCount": 1
     },
     {
@@ -18192,8 +18192,8 @@
       "inferredRole": "storage-localstorage",
       "candidateModule": "storage",
       "confidence": "low",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 3,
+      "refsInCount": 1
     },
     {
       "id": "S0719",
@@ -18218,7 +18218,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 15
     },
     {
       "id": "S0720",
@@ -18243,7 +18243,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0721",
@@ -18267,8 +18267,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 4,
+      "refsInCount": 2
     },
     {
       "id": "S0722",
@@ -18292,8 +18292,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0723",
@@ -18318,7 +18318,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0724",
@@ -18368,7 +18368,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0726",
@@ -18393,7 +18393,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0727",
@@ -18418,7 +18418,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0728",
@@ -18443,7 +18443,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0729",
@@ -18467,7 +18467,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 2,
       "refsInCount": 1
     },
     {
@@ -18492,7 +18492,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 1,
+      "refsOutCount": 3,
       "refsInCount": 4
     },
     {
@@ -18518,7 +18518,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 4
     },
     {
       "id": "S0732",
@@ -18543,7 +18543,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0733",
@@ -18568,7 +18568,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 1,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0734",
@@ -18596,7 +18596,7 @@
       "candidateModule": "storage",
       "confidence": "low",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 10
     },
     {
       "id": "S0735",
@@ -18624,7 +18624,7 @@
       "candidateModule": "storage",
       "confidence": "low",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0736",
@@ -18652,7 +18652,7 @@
       "candidateModule": "storage",
       "confidence": "low",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0737",
@@ -18680,7 +18680,7 @@
       "candidateModule": "storage",
       "confidence": "low",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 7
     },
     {
       "id": "S0738",
@@ -18705,7 +18705,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0739",
@@ -18732,7 +18732,7 @@
       "candidateModule": "storage",
       "confidence": "low",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 19
     },
     {
       "id": "S0740",
@@ -18757,7 +18757,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0741",
@@ -18782,7 +18782,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 11
     },
     {
       "id": "S0742",
@@ -18807,7 +18807,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 5
     },
     {
       "id": "S0743",
@@ -18831,7 +18831,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 17,
       "refsInCount": 6
     },
     {
@@ -18858,7 +18858,7 @@
       "inferredRole": "network-ranking",
       "candidateModule": "services",
       "confidence": "high",
-      "refsOutCount": 0,
+      "refsOutCount": 1,
       "refsInCount": 5
     },
     {
@@ -18884,7 +18884,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0746",
@@ -18909,7 +18909,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 4
     },
     {
       "id": "S0747",
@@ -18934,7 +18934,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 6
     },
     {
       "id": "S0748",
@@ -18959,7 +18959,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0749",
@@ -18984,7 +18984,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0750",
@@ -19009,7 +19009,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0751",
@@ -19035,8 +19035,8 @@
       "inferredRole": "network-ranking",
       "candidateModule": "services",
       "confidence": "high",
-      "refsOutCount": 23,
-      "refsInCount": 0
+      "refsOutCount": 80,
+      "refsInCount": 1
     },
     {
       "id": "S0752",
@@ -19115,7 +19115,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0755",
@@ -19140,7 +19140,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0756",
@@ -19164,7 +19164,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 2,
       "refsInCount": 1
     },
     {
@@ -19190,7 +19190,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0758",
@@ -19215,7 +19215,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0759",
@@ -19240,7 +19240,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 8
     },
     {
       "id": "S0760",
@@ -19265,7 +19265,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0761",
@@ -19290,7 +19290,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 6
     },
     {
       "id": "S0762",
@@ -19315,7 +19315,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0763",
@@ -19340,7 +19340,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0764",
@@ -19365,7 +19365,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0765",
@@ -19392,7 +19392,7 @@
       "candidateModule": "gameplay",
       "confidence": "low",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0766",
@@ -19418,7 +19418,7 @@
       "inferredRole": "ui-dom",
       "candidateModule": "ui",
       "confidence": "low",
-      "refsOutCount": 0,
+      "refsOutCount": 13,
       "refsInCount": 3
     },
     {
@@ -19470,7 +19470,7 @@
       "inferredRole": "gameplay-geometry",
       "candidateModule": "gameplay",
       "confidence": "low",
-      "refsOutCount": 1,
+      "refsOutCount": 13,
       "refsInCount": 1
     },
     {
@@ -19496,7 +19496,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0770",
@@ -19521,7 +19521,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0771",
@@ -19548,7 +19548,7 @@
       "candidateModule": "ui",
       "confidence": "low",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 86
     },
     {
       "id": "S0772",
@@ -19572,8 +19572,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 12
     },
     {
       "id": "S0773",
@@ -19597,8 +19597,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 14
     },
     {
       "id": "S0774",
@@ -19622,8 +19622,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 4
     },
     {
       "id": "S0775",
@@ -19647,8 +19647,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 3
     },
     {
       "id": "S0776",
@@ -19672,8 +19672,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 8
     },
     {
       "id": "S0777",
@@ -19697,8 +19697,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 22
     },
     {
       "id": "S0778",
@@ -19722,8 +19722,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 7
     },
     {
       "id": "S0779",
@@ -19747,8 +19747,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 6
     },
     {
       "id": "S0780",
@@ -19772,8 +19772,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 10
     },
     {
       "id": "S0781",
@@ -19797,8 +19797,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 3
     },
     {
       "id": "S0782",
@@ -19822,8 +19822,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 27
     },
     {
       "id": "S0783",
@@ -19847,8 +19847,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 45
     },
     {
       "id": "S0784",
@@ -19872,8 +19872,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 4,
+      "refsInCount": 3
     },
     {
       "id": "S0785",
@@ -19924,7 +19924,7 @@
       "inferredRole": "ui-dom",
       "candidateModule": "ui",
       "confidence": "low",
-      "refsOutCount": 1,
+      "refsOutCount": 5,
       "refsInCount": 0
     },
     {
@@ -19950,7 +19950,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 4
     },
     {
       "id": "S0788",
@@ -19975,7 +19975,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0789",
@@ -20000,7 +20000,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0790",
@@ -20024,8 +20024,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 71
     },
     {
       "id": "S0791",
@@ -20050,7 +20050,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 9
     },
     {
       "id": "S0792",
@@ -20075,7 +20075,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 8
     },
     {
       "id": "S0793",
@@ -20100,7 +20100,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 14
     },
     {
       "id": "S0794",
@@ -20125,7 +20125,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 10
     },
     {
       "id": "S0795",
@@ -20150,7 +20150,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 6
     },
     {
       "id": "S0796",
@@ -20175,7 +20175,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 9
     },
     {
       "id": "S0797",
@@ -20200,7 +20200,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 7
     },
     {
       "id": "S0798",
@@ -20225,7 +20225,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 11
     },
     {
       "id": "S0799",
@@ -20250,7 +20250,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 22
     },
     {
       "id": "S0800",
@@ -20275,7 +20275,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 6
     },
     {
       "id": "S0801",
@@ -20300,7 +20300,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 9
     },
     {
       "id": "S0802",
@@ -20325,7 +20325,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 4
     },
     {
       "id": "S0803",
@@ -20350,7 +20350,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 8
     },
     {
       "id": "S0804",
@@ -20375,7 +20375,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 7
     },
     {
       "id": "S0805",
@@ -20400,7 +20400,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 13
     },
     {
       "id": "S0806",
@@ -20424,8 +20424,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 2,
+      "refsInCount": 4
     },
     {
       "id": "S0807",
@@ -20451,7 +20451,7 @@
       "inferredRole": "input",
       "candidateModule": "input",
       "confidence": "medium",
-      "refsOutCount": 1,
+      "refsOutCount": 26,
       "refsInCount": 0
     },
     {
@@ -20476,7 +20476,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 3,
       "refsInCount": 0
     },
     {
@@ -20501,7 +20501,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 6,
       "refsInCount": 4
     },
     {
@@ -20528,7 +20528,7 @@
       "inferredRole": "input",
       "candidateModule": "input",
       "confidence": "low",
-      "refsOutCount": 2,
+      "refsOutCount": 18,
       "refsInCount": 0
     },
     {
@@ -20553,7 +20553,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 11,
       "refsInCount": 1
     },
     {
@@ -20579,7 +20579,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0813",
@@ -20604,7 +20604,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 8
     },
     {
       "id": "S0814",
@@ -20629,7 +20629,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 7
     },
     {
       "id": "S0815",
@@ -20653,8 +20653,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 7,
+      "refsInCount": 2
     },
     {
       "id": "S0816",
@@ -20678,7 +20678,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 6,
       "refsInCount": 6
     },
     {
@@ -20703,8 +20703,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 4,
+      "refsInCount": 3
     },
     {
       "id": "S0818",
@@ -20729,7 +20729,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 9
     },
     {
       "id": "S0819",
@@ -20754,7 +20754,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0820",
@@ -20779,7 +20779,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 6
     },
     {
       "id": "S0821",
@@ -20804,7 +20804,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 4
     },
     {
       "id": "S0822",
@@ -20829,7 +20829,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0823",
@@ -20854,7 +20854,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0824",
@@ -20880,8 +20880,8 @@
       "inferredRole": "ui-dom",
       "candidateModule": "ui",
       "confidence": "low",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 5,
+      "refsInCount": 3
     },
     {
       "id": "S0825",
@@ -20905,8 +20905,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 9,
+      "refsInCount": 7
     },
     {
       "id": "S0826",
@@ -20930,7 +20930,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 10,
+      "refsOutCount": 78,
       "refsInCount": 3
     },
     {
@@ -20955,8 +20955,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 1,
-      "refsInCount": 0
+      "refsOutCount": 6,
+      "refsInCount": 2
     },
     {
       "id": "S0828",
@@ -20981,7 +20981,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0829",
@@ -21005,8 +21005,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0830",
@@ -21030,8 +21030,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0831",
@@ -21055,8 +21055,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0832",
@@ -21080,7 +21080,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 3,
+      "refsOutCount": 12,
       "refsInCount": 2
     },
     {
@@ -21106,7 +21106,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0834",
@@ -21131,7 +21131,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0835",
@@ -21157,7 +21157,7 @@
       "inferredRole": "gameplay-geometry",
       "candidateModule": "gameplay",
       "confidence": "low",
-      "refsOutCount": 2,
+      "refsOutCount": 40,
       "refsInCount": 1
     },
     {
@@ -21183,7 +21183,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0837",
@@ -21208,7 +21208,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0838",
@@ -21233,7 +21233,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 4
     },
     {
       "id": "S0839",
@@ -21259,7 +21259,7 @@
       "inferredRole": "input",
       "candidateModule": "input",
       "confidence": "low",
-      "refsOutCount": 0,
+      "refsOutCount": 7,
       "refsInCount": 0
     },
     {
@@ -21287,7 +21287,7 @@
       "inferredRole": "ui-dom",
       "candidateModule": "ui",
       "confidence": "medium",
-      "refsOutCount": 8,
+      "refsOutCount": 77,
       "refsInCount": 2
     },
     {
@@ -21312,7 +21312,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 2,
+      "refsOutCount": 3,
       "refsInCount": 0
     },
     {
@@ -21337,7 +21337,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 5,
+      "refsOutCount": 11,
       "refsInCount": 6
     },
     {
@@ -21363,7 +21363,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 5
     },
     {
       "id": "S0844",
@@ -21388,7 +21388,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0845",
@@ -21413,7 +21413,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 1
     },
     {
       "id": "S0846",
@@ -21438,7 +21438,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 9
     },
     {
       "id": "S0847",
@@ -21463,7 +21463,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 5
     },
     {
       "id": "S0848",
@@ -21488,7 +21488,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 14
     },
     {
       "id": "S0849",
@@ -21513,7 +21513,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 8
     },
     {
       "id": "S0850",
@@ -21538,7 +21538,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 6
     },
     {
       "id": "S0851",
@@ -21562,8 +21562,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 6,
+      "refsInCount": 6
     },
     {
       "id": "S0852",
@@ -21589,7 +21589,7 @@
       "inferredRole": "ui-dom",
       "candidateModule": "ui",
       "confidence": "low",
-      "refsOutCount": 0,
+      "refsOutCount": 5,
       "refsInCount": 13
     },
     {
@@ -21614,7 +21614,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 1,
+      "refsOutCount": 19,
       "refsInCount": 0
     },
     {
@@ -21639,7 +21639,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 1,
+      "refsOutCount": 6,
       "refsInCount": 1
     },
     {
@@ -21689,7 +21689,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 6,
+      "refsOutCount": 16,
       "refsInCount": 2
     },
     {
@@ -21715,7 +21715,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 19
     },
     {
       "id": "S0858",
@@ -21739,8 +21739,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 1,
-      "refsInCount": 0
+      "refsOutCount": 3,
+      "refsInCount": 3
     },
     {
       "id": "S0859",
@@ -21764,7 +21764,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 23,
       "refsInCount": 2
     },
     {
@@ -21790,7 +21790,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 7
     },
     {
       "id": "S0861",
@@ -21815,7 +21815,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 11
     },
     {
       "id": "S0862",
@@ -21839,7 +21839,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 5,
+      "refsOutCount": 36,
       "refsInCount": 1
     },
     {
@@ -21864,7 +21864,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 1,
+      "refsOutCount": 3,
       "refsInCount": 2
     },
     {
@@ -21889,7 +21889,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 1,
+      "refsOutCount": 2,
       "refsInCount": 0
     },
     {
@@ -21915,7 +21915,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0866",
@@ -21940,7 +21940,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0867",
@@ -21965,7 +21965,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0868",
@@ -21990,7 +21990,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 4
     },
     {
       "id": "S0869",
@@ -22015,7 +22015,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0870",
@@ -22039,8 +22039,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0871",
@@ -22064,7 +22064,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 4,
       "refsInCount": 1
     },
     {
@@ -22089,7 +22089,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 3,
+      "refsOutCount": 21,
       "refsInCount": 1
     },
     {
@@ -22116,7 +22116,7 @@
       "inferredRole": "ui-dom",
       "candidateModule": "ui",
       "confidence": "low",
-      "refsOutCount": 2,
+      "refsOutCount": 17,
       "refsInCount": 3
     },
     {
@@ -22141,7 +22141,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 6,
+      "refsOutCount": 16,
       "refsInCount": 0
     },
     {
@@ -22168,7 +22168,7 @@
       "inferredRole": "ui-dom",
       "candidateModule": "ui",
       "confidence": "low",
-      "refsOutCount": 0,
+      "refsOutCount": 2,
       "refsInCount": 0
     },
     {
@@ -22195,7 +22195,7 @@
       "inferredRole": "ui-dom",
       "candidateModule": "ui",
       "confidence": "low",
-      "refsOutCount": 2,
+      "refsOutCount": 14,
       "refsInCount": 2
     },
     {
@@ -22220,7 +22220,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 4,
+      "refsOutCount": 16,
       "refsInCount": 0
     },
     {
@@ -22272,7 +22272,7 @@
       "inferredRole": "ui-dom",
       "candidateModule": "ui",
       "confidence": "low",
-      "refsOutCount": 14,
+      "refsOutCount": 69,
       "refsInCount": 4
     },
     {
@@ -22297,7 +22297,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 1,
+      "refsOutCount": 3,
       "refsInCount": 0
     },
     {
@@ -22322,7 +22322,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 1,
       "refsInCount": 8
     },
     {
@@ -22349,7 +22349,7 @@
       "inferredRole": "ui-dom",
       "candidateModule": "ui",
       "confidence": "low",
-      "refsOutCount": 9,
+      "refsOutCount": 38,
       "refsInCount": 0
     },
     {
@@ -22399,7 +22399,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
+      "refsOutCount": 13,
       "refsInCount": 4
     },
     {
@@ -22424,7 +22424,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 7,
+      "refsOutCount": 52,
       "refsInCount": 0
     },
     {
@@ -22451,8 +22451,8 @@
       "inferredRole": "input",
       "candidateModule": "input",
       "confidence": "low",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 2
     },
     {
       "id": "S0887",
@@ -22477,7 +22477,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0888",
@@ -22503,7 +22503,7 @@
       "inferredRole": "gameplay-geometry",
       "candidateModule": "gameplay",
       "confidence": "low",
-      "refsOutCount": 5,
+      "refsOutCount": 17,
       "refsInCount": 1
     },
     {
@@ -22529,7 +22529,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 3
     },
     {
       "id": "S0890",
@@ -22553,8 +22553,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0891",
@@ -22579,7 +22579,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 10
     },
     {
       "id": "S0892",
@@ -22604,7 +22604,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 4
     },
     {
       "id": "S0893",
@@ -22628,7 +22628,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 4,
+      "refsOutCount": 23,
       "refsInCount": 1
     },
     {
@@ -22656,7 +22656,7 @@
       "candidateModule": "gameplay",
       "confidence": "low",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0895",
@@ -22681,7 +22681,7 @@
       "candidateModule": null,
       "confidence": "none",
       "refsOutCount": 0,
-      "refsInCount": 0
+      "refsInCount": 2
     },
     {
       "id": "S0896",
@@ -22707,7 +22707,7 @@
       "inferredRole": "gameplay-geometry",
       "candidateModule": "gameplay",
       "confidence": "low",
-      "refsOutCount": 13,
+      "refsOutCount": 59,
       "refsInCount": 1
     },
     {
@@ -22732,7 +22732,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 8,
+      "refsOutCount": 12,
       "refsInCount": 2
     },
     {
@@ -22784,8 +22784,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 3
     },
     {
       "id": "S0900",
@@ -22809,8 +22809,8 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 0,
-      "refsInCount": 0
+      "refsOutCount": 1,
+      "refsInCount": 1
     },
     {
       "id": "S0901",
@@ -22834,7 +22834,7 @@
       "inferredRole": null,
       "candidateModule": null,
       "confidence": "none",
-      "refsOutCount": 5,
+      "refsOutCount": 19,
       "refsInCount": 0
     }
   ]
