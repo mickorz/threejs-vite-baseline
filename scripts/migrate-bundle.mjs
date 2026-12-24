@@ -12,6 +12,11 @@ import { parse } from "@babel/parser";
 const FORCE = process.argv.includes("--force");
 const manifest = JSON.parse(readFileSync("docs/migration/migration-manifest.json", "utf8"));
 const source = readFileSync(manifest.source, "utf8");
+// 模块间 import 生成所需：符号 id 映射与依赖边（分析产物随仓库入库）
+const symIndex = JSON.parse(readFileSync("docs/analysis/symbol-index.json", "utf8"));
+const depGraph = JSON.parse(readFileSync("docs/analysis/dependency-graph.json", "utf8"));
+const idByName = new Map(symIndex.symbols.map((s) => [s.id, s.name]));
+const nameToId = new Map(symIndex.symbols.map((s) => [s.name, s.id]));
 const t0 = Date.now();
 const audit = [];
 const log = (s) => { audit.push(s); console.log(s); };
@@ -78,17 +83,41 @@ for (const m of manifest.modules) {
   const lines = [
     `// ${m.path} —— 从 game.bundle.js 按清单逐字节迁出（Batch ${m.batch}）`,
     "// 符号名保留 esbuild minify 原名：bundle 工作副本经 import 同名绑定引用，引用处零修改。",
-    "// 职责注释为 AI 推断（非原始开发者命名）；var->const 依据审计：所有符号声明后无再赋值。",
     m.sealed
       ? "// [正式源码] 本文件已封存（sealed）：可直接编辑开发，Generator 不会覆盖；--force 重生成会先备份为 .bak。"
       : "// [生成物] 本文件由迁移脚本生成，验收后将在 manifest 中标记 sealed=true 转为正式源码。",
     `// 冻结基线 SHA-256: ${manifest.sourceSha256}`,
     "",
   ];
+  // 模块间 import：本模块符号引用的其他模块符号（含跨批次正式源码），按依赖边自动推导
+  const localNames = new Set(m.symbols.map((s) => s.name));
+  const neededByModule = new Map(); // targetModulePath -> Set<name>
+  for (const s of m.symbols) {
+    const sid = nameToId.get(s.name);
+    for (const e of depGraph.edges.filter((x) => x.from === sid)) {
+      const tn = idByName.get(e.to);
+      if (!tn || localNames.has(tn)) continue;
+      const tm = manifest.modules.find((x) => x.symbols.some((y) => y.name === tn));
+      if (tm && tm.path !== m.path) {
+        if (!neededByModule.has(tm.path)) neededByModule.set(tm.path, new Set());
+        neededByModule.get(tm.path).add(tn);
+      }
+    }
+  }
+  const interImports = [...neededByModule].map(([p, names]) => `import { ${[...names].sort().join(", ")} } from "${p.replace(/^src\//, "../").replace(/\.js$/, ".js")}";`);
+  const bodyStart = lines.length;
   for (const s of m.symbols) {
     const c = cuts.find((x) => x.name === s.name);
     lines.push(c.isFn ? `export ${c.initText} // ${s.role ?? ""}` : `export const ${s.name} = ${c.initText}; // ${s.role ?? ""}`);
   }
+  // 语义映射表（T19）：原始符号 -> 推断语义名，保留原始名导出不变，避免命名冲突；全部标注为推断
+  lines.push("", "// 符号语义映射表（原始名 -> 推断语义名；AI 推断，非原始开发者命名；证据见 docs/analysis/）:");
+  for (const s of m.symbols) {
+    const c = cuts.find((x) => x.name === s.name);
+    lines.push(`//   ${s.name.padEnd(6)} -> ${s.semanticName ?? "(待命名)"}  // ${s.role ?? ""} | ${c.isFn ? "function" : "const"} | ${c.initText.length}B`);
+  }
+  // import 行插在文件说明注释之后、导出之前
+  lines.splice(bodyStart, 0, ...interImports, "");
   const exists = existsSync(m.path);
   if (exists && m.sealed && !FORCE) {
     moduleSkip++;
@@ -104,7 +133,7 @@ for (const m of manifest.modules) {
     mkdirSync(m.path.split("/").slice(0, -1).join("/"), { recursive: true });
     writeFileSync(m.path, lines.join("\n") + "\n");
     moduleGen++;
-    log(`  - [生成] ${m.path}（${m.symbols.length} 个导出，init 文本逐字节复制）`);
+    log(`  - [生成] ${m.path}（${m.symbols.length} 个导出，${interImports.length} 条模块间 import，init 文本逐字节复制）`);
   }
   importLines.push(`import { ${m.symbols.map((s) => s.name).join(", ")} } from "${m.path.replace(/^src\//, "../")}";`);
 }

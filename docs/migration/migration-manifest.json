@@ -13,46 +13,1025 @@
       "sealed": true,
       "$comment": "Batch 3.1 已验收的 Storage 正式源码：开发者可直接编辑，Generator 不得静默覆盖",
       "symbols": [
-        { "name": "Kd", "role": "存档日志 localStorage key（推断）" },
-        { "name": "qd", "role": "个人最佳 localStorage key（推断）" },
-        { "name": "Jd", "role": "历史版本遗留 key 列表（推断）" },
-        { "name": "Yd", "role": "有限数值校验（推断）" },
-        { "name": "Zd", "role": "localStorage 安全读取（推断）" },
-        { "name": "Qd", "role": "localStorage 安全写入（推断）" },
-        { "name": "ef", "role": "成绩比较（剩余优先）（推断）" },
-        { "name": "tf", "role": "读取个人最佳（推断）" },
-        { "name": "rf", "role": "清除全部游戏存储 key（推断）" }
+        {
+          "name": "Kd",
+          "role": "存档日志 localStorage key（推断）"
+        },
+        {
+          "name": "qd",
+          "role": "个人最佳 localStorage key（推断）"
+        },
+        {
+          "name": "Jd",
+          "role": "历史版本遗留 key 列表（推断）"
+        },
+        {
+          "name": "Yd",
+          "role": "有限数值校验（推断）"
+        },
+        {
+          "name": "Zd",
+          "role": "localStorage 安全读取（推断）"
+        },
+        {
+          "name": "Qd",
+          "role": "localStorage 安全写入（推断）"
+        },
+        {
+          "name": "ef",
+          "role": "成绩比较（剩余优先）（推断）"
+        },
+        {
+          "name": "tf",
+          "role": "读取个人最佳（推断）"
+        },
+        {
+          "name": "rf",
+          "role": "清除全部游戏存储 key（推断）"
+        }
       ]
     },
     {
       "path": "src/config/brand.js",
       "batch": "3.2",
-      "sealed": false,
+      "sealed": true,
       "$comment": "分享与品牌展示常量（A 类样本）：全部字面量零依赖，引用方 Qf/ep/Hf/zm 留在 bundle",
       "symbols": [
-        { "name": "Bf", "role": "游戏标题（推断）" },
-        { "name": "Vf", "role": "分享 hashtag（推断）" },
-        { "name": "Gf", "role": "分享画布宽（推断）" },
-        { "name": "Kf", "role": "分享画布高（推断）" },
-        { "name": "qf", "role": "分享画布可视高（推断）" },
-        { "name": "Jf", "role": "分享图背景色（推断）" },
-        { "name": "Yf", "role": "分享图前景色（推断）" },
-        { "name": "Xf", "role": "分享图辅助色（推断）" },
-        { "name": "Zf", "role": "站点域名（推断）" }
+        {
+          "name": "Bf",
+          "role": "游戏标题（推断）"
+        },
+        {
+          "name": "Vf",
+          "role": "分享 hashtag（推断）"
+        },
+        {
+          "name": "Gf",
+          "role": "分享画布宽（推断）"
+        },
+        {
+          "name": "Kf",
+          "role": "分享画布高（推断）"
+        },
+        {
+          "name": "qf",
+          "role": "分享画布可视高（推断）"
+        },
+        {
+          "name": "Jf",
+          "role": "分享图背景色（推断）"
+        },
+        {
+          "name": "Yf",
+          "role": "分享图前景色（推断）"
+        },
+        {
+          "name": "Xf",
+          "role": "分享图辅助色（推断）"
+        },
+        {
+          "name": "Zf",
+          "role": "站点域名（推断）"
+        }
       ]
     },
     {
       "path": "src/config/nickname.js",
       "batch": "3.2",
-      "sealed": false,
+      "sealed": true,
       "$comment": "昵称校验逻辑（B+C 类样本）：模块内闭包完整 gf->df,ff,hf->pf,mf，引用方 Lf/bm/Um 留在 bundle",
       "symbols": [
-        { "name": "df", "role": "默认昵称（推断）" },
-        { "name": "ff", "role": "昵称格式正则（推断）" },
-        { "name": "pf", "role": "屏蔽词正则（推断）" },
-        { "name": "mf", "role": "屏蔽词例外正则（推断）" },
-        { "name": "hf", "role": "屏蔽词检测（含例外豁免）（推断）" },
-        { "name": "gf", "role": "昵称清洗与校验（推断）" }
+        {
+          "name": "df",
+          "role": "默认昵称（推断）"
+        },
+        {
+          "name": "ff",
+          "role": "昵称格式正则（推断）"
+        },
+        {
+          "name": "pf",
+          "role": "屏蔽词正则（推断）"
+        },
+        {
+          "name": "mf",
+          "role": "屏蔽词例外正则（推断）"
+        },
+        {
+          "name": "hf",
+          "role": "屏蔽词检测（含例外豁免）（推断）"
+        },
+        {
+          "name": "gf",
+          "role": "昵称清洗与校验（推断）"
+        }
+      ]
+    },
+    {
+      "path": "src/config/constants.js",
+      "batch": "3.3",
+      "sealed": false,
+      "symbols": [
+        {
+          "name": "us",
+          "role": "rendering Immutable（推断）"
+        },
+        {
+          "name": "ys",
+          "role": "rendering Immutable（推断）"
+        },
+        {
+          "name": "bs",
+          "role": "config Immutable（推断）"
+        },
+        {
+          "name": "xs",
+          "role": "rendering Immutable（推断）"
+        },
+        {
+          "name": "Os",
+          "role": "config Immutable（推断）"
+        },
+        {
+          "name": "ks",
+          "role": "config Immutable（推断）"
+        },
+        {
+          "name": "Qs",
+          "role": "config Immutable（推断）"
+        },
+        {
+          "name": "$s",
+          "role": "config Immutable（推断）"
+        },
+        {
+          "name": "Xc",
+          "role": "config Immutable（推断）"
+        },
+        {
+          "name": "tl",
+          "role": "loaders Immutable（推断）"
+        },
+        {
+          "name": "_l",
+          "role": "config Immutable（推断）"
+        },
+        {
+          "name": "xl",
+          "role": "config Immutable（推断）"
+        },
+        {
+          "name": "ql",
+          "role": "rendering Immutable（推断）"
+        },
+        {
+          "name": "Jl",
+          "role": "loaders Immutable（推断）"
+        },
+        {
+          "name": "Xl",
+          "role": "loaders Immutable（推断）"
+        },
+        {
+          "name": "eu",
+          "role": "loaders Immutable（推断）"
+        },
+        {
+          "name": "tu",
+          "role": "loaders Immutable（推断）"
+        },
+        {
+          "name": "lu",
+          "role": "services Immutable（推断）"
+        },
+        {
+          "name": "uu",
+          "role": "services Immutable（推断）"
+        },
+        {
+          "name": "_u",
+          "role": "services Immutable（推断）"
+        },
+        {
+          "name": "vu",
+          "role": "services Immutable（推断）"
+        },
+        {
+          "name": "Tu",
+          "role": "rendering Immutable（推断）"
+        },
+        {
+          "name": "Eu",
+          "role": "loaders Immutable（推断）"
+        },
+        {
+          "name": "Du",
+          "role": "loaders Immutable（推断）"
+        },
+        {
+          "name": "Ou",
+          "role": "loaders Immutable（推断）"
+        },
+        {
+          "name": "ku",
+          "role": "loaders Immutable（推断）"
+        },
+        {
+          "name": "ju",
+          "role": "loaders Immutable（推断）"
+        },
+        {
+          "name": "Pu",
+          "role": "loaders Immutable（推断）"
+        },
+        {
+          "name": "Fu",
+          "role": "loaders Immutable（推断）"
+        },
+        {
+          "name": "Iu",
+          "role": "loaders Immutable（推断）"
+        },
+        {
+          "name": "Bu",
+          "role": "loaders Immutable（推断）"
+        },
+        {
+          "name": "Hu",
+          "role": "config Immutable（推断）"
+        },
+        {
+          "name": "Uu",
+          "role": "config Immutable（推断）"
+        },
+        {
+          "name": "Ku",
+          "role": "rendering Immutable（推断）"
+        },
+        {
+          "name": "qu",
+          "role": "config Immutable（推断）"
+        },
+        {
+          "name": "Ju",
+          "role": "config Immutable（推断）"
+        },
+        {
+          "name": "Yu",
+          "role": "config Immutable（推断）"
+        },
+        {
+          "name": "Xu",
+          "role": "config Immutable（推断）"
+        },
+        {
+          "name": "ed",
+          "role": "gameplay Immutable（推断）"
+        },
+        {
+          "name": "td",
+          "role": "gameplay Immutable（推断）"
+        },
+        {
+          "name": "nd",
+          "role": "config Immutable（推断）"
+        },
+        {
+          "name": "rd",
+          "role": "gameplay Immutable（推断）"
+        },
+        {
+          "name": "id",
+          "role": "gameplay Immutable（推断）"
+        },
+        {
+          "name": "sd",
+          "role": "gameplay Immutable（推断）"
+        },
+        {
+          "name": "cd",
+          "role": "gameplay Immutable（推断）"
+        },
+        {
+          "name": "ld",
+          "role": "gameplay Immutable（推断）"
+        },
+        {
+          "name": "ud",
+          "role": "gameplay Immutable（推断）"
+        },
+        {
+          "name": "hd",
+          "role": "rendering Immutable（推断）"
+        },
+        {
+          "name": "gd",
+          "role": "rendering Immutable（推断）"
+        },
+        {
+          "name": "vd",
+          "role": "rendering Immutable（推断）"
+        },
+        {
+          "name": "xd",
+          "role": "rendering Immutable（推断）"
+        },
+        {
+          "name": "Sd",
+          "role": "rendering Immutable（推断）"
+        },
+        {
+          "name": "Cd",
+          "role": "rendering Immutable（推断）"
+        },
+        {
+          "name": "wd",
+          "role": "rendering Immutable（推断）"
+        },
+        {
+          "name": "Td",
+          "role": "rendering Immutable（推断）"
+        },
+        {
+          "name": "Dd",
+          "role": "rendering Immutable（推断）"
+        },
+        {
+          "name": "Od",
+          "role": "rendering Immutable（推断）"
+        },
+        {
+          "name": "kd",
+          "role": "rendering Immutable（推断）"
+        },
+        {
+          "name": "jd",
+          "role": "loaders Immutable（推断）"
+        },
+        {
+          "name": "Md",
+          "role": "loaders Immutable（推断）"
+        },
+        {
+          "name": "Nd",
+          "role": "loaders Immutable（推断）"
+        },
+        {
+          "name": "Pd",
+          "role": "loaders Immutable（推断）"
+        },
+        {
+          "name": "Fd",
+          "role": "loaders Immutable（推断）"
+        },
+        {
+          "name": "Id",
+          "role": "loaders Immutable（推断）"
+        },
+        {
+          "name": "Rd",
+          "role": "loaders Immutable（推断）"
+        },
+        {
+          "name": "zd",
+          "role": "loaders Immutable（推断）"
+        },
+        {
+          "name": "Bd",
+          "role": "audio Immutable（推断）"
+        },
+        {
+          "name": "Vd",
+          "role": "audio Immutable（推断）"
+        },
+        {
+          "name": "Hd",
+          "role": "audio Immutable（推断）"
+        },
+        {
+          "name": "_f",
+          "role": "services Immutable（推断）"
+        },
+        {
+          "name": "vf",
+          "role": "services Immutable（推断）"
+        },
+        {
+          "name": "Pf",
+          "role": "gameplay Immutable（推断）"
+        },
+        {
+          "name": "Ff",
+          "role": "gameplay Immutable（推断）"
+        },
+        {
+          "name": "If",
+          "role": "services Immutable（推断）"
+        },
+        {
+          "name": "Np",
+          "role": "input Immutable（推断）"
+        },
+        {
+          "name": "Lp",
+          "role": "gameplay Immutable（推断）"
+        },
+        {
+          "name": "im",
+          "role": "ui Immutable（推断）"
+        },
+        {
+          "name": "fm",
+          "role": "ui Immutable（推断）"
+        },
+        {
+          "name": "pm",
+          "role": "ui Immutable（推断）"
+        },
+        {
+          "name": "mm",
+          "role": "ui Immutable（推断）"
+        },
+        {
+          "name": "Om",
+          "role": "ui Immutable（推断）"
+        },
+        {
+          "name": "th",
+          "role": "gameplay Immutable（推断）"
+        },
+        {
+          "name": "nh",
+          "role": "gameplay Immutable（推断）"
+        }
+      ]
+    },
+    {
+      "path": "src/shared/helpers.js",
+      "batch": "3.3",
+      "sealed": false,
+      "symbols": [
+        {
+          "name": "ms",
+          "role": "loaders PureFunction（推断）"
+        },
+        {
+          "name": "hs",
+          "role": "rendering PureFunction（推断）"
+        },
+        {
+          "name": "gs",
+          "role": "rendering PureFunction（推断）"
+        },
+        {
+          "name": "Fs",
+          "role": "rendering PureFunction（推断）"
+        },
+        {
+          "name": "zs",
+          "role": "loaders PureFunction（推断）"
+        },
+        {
+          "name": "Us",
+          "role": "rendering PureFunction（推断）"
+        },
+        {
+          "name": "Ws",
+          "role": "loaders PureFunction（推断）"
+        },
+        {
+          "name": "Ks",
+          "role": "rendering PureFunction（推断）"
+        },
+        {
+          "name": "ec",
+          "role": "rendering PureFunction（推断）"
+        },
+        {
+          "name": "tc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "nc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "rc",
+          "role": "rendering PureFunction（推断）"
+        },
+        {
+          "name": "ic",
+          "role": "rendering PureFunction（推断）"
+        },
+        {
+          "name": "ac",
+          "role": "rendering PureFunction（推断）"
+        },
+        {
+          "name": "oc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "sc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "cc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "lc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "uc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "dc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "fc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "pc",
+          "role": "rendering PureFunction（推断）"
+        },
+        {
+          "name": "mc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "hc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "gc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "_c",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "vc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "yc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "bc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "xc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "Dc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "Oc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "kc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "Ac",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "jc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "Mc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "Nc",
+          "role": "rendering PureFunction（推断）"
+        },
+        {
+          "name": "Pc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "Fc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "Ic",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "Lc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "Rc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "zc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "Bc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "Vc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "Yc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "Zc",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "el",
+          "role": "rendering PureFunction（推断）"
+        },
+        {
+          "name": "rl",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "ol",
+          "role": "loaders PureFunction（推断）"
+        },
+        {
+          "name": "cl",
+          "role": "loaders PureFunction（推断）"
+        },
+        {
+          "name": "dl",
+          "role": "loaders PureFunction（推断）"
+        },
+        {
+          "name": "fl",
+          "role": "loaders PureFunction（推断）"
+        },
+        {
+          "name": "pl",
+          "role": "loaders PureFunction（推断）"
+        },
+        {
+          "name": "ml",
+          "role": "loaders PureFunction（推断）"
+        },
+        {
+          "name": "hl",
+          "role": "loaders PureFunction（推断）"
+        },
+        {
+          "name": "gl",
+          "role": "loaders PureFunction（推断）"
+        },
+        {
+          "name": "yl",
+          "role": "rendering PureFunction（推断）"
+        },
+        {
+          "name": "Sl",
+          "role": "loaders PureFunction（推断）"
+        },
+        {
+          "name": "Cl",
+          "role": "loaders PureFunction（推断）"
+        },
+        {
+          "name": "wl",
+          "role": "loaders PureFunction（推断）"
+        },
+        {
+          "name": "Tl",
+          "role": "loaders PureFunction（推断）"
+        },
+        {
+          "name": "El",
+          "role": "loaders PureFunction（推断）"
+        },
+        {
+          "name": "Dl",
+          "role": "loaders PureFunction（推断）"
+        },
+        {
+          "name": "Ol",
+          "role": "loaders PureFunction（推断）"
+        },
+        {
+          "name": "kl",
+          "role": "loaders PureFunction（推断）"
+        },
+        {
+          "name": "Fl",
+          "role": "rendering PureFunction（推断）"
+        },
+        {
+          "name": "Il",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "Ll",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "Rl",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "zl",
+          "role": "rendering PureFunction（推断）"
+        },
+        {
+          "name": "Ul",
+          "role": "rendering PureFunction（推断）"
+        },
+        {
+          "name": "su",
+          "role": "rendering PureFunction（推断）"
+        },
+        {
+          "name": "X",
+          "role": "loaders PureFunction（推断）"
+        },
+        {
+          "name": "Mu",
+          "role": "loaders PureFunction（推断）"
+        },
+        {
+          "name": "Nu",
+          "role": "loaders PureFunction（推断）"
+        },
+        {
+          "name": "Vu",
+          "role": "loaders PureFunction（推断）"
+        },
+        {
+          "name": "ad",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "yd",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "af",
+          "role": "ui PureFunction（推断）",
+          "semanticName": "formatTofuPercent"
+        },
+        {
+          "name": "of",
+          "role": "gameplay PureFunction（推断）",
+          "semanticName": "formatMedian"
+        },
+        {
+          "name": "cf",
+          "role": "ui PureFunction（推断）",
+          "semanticName": "buildRunSummaryLine"
+        },
+        {
+          "name": "lf",
+          "role": "gameplay PureFunction（推断）",
+          "semanticName": "inputRepeatAccel"
+        },
+        {
+          "name": "uf",
+          "role": "gameplay PureFunction（推断）",
+          "semanticName": "encodeMoveLog"
+        },
+        {
+          "name": "zf",
+          "role": "ui PureFunction（推断）"
+        },
+        {
+          "name": "Z",
+          "role": "ui PureFunction（推断）",
+          "semanticName": "querySelector"
+        },
+        {
+          "name": "rp",
+          "role": "input PureFunction（推断）",
+          "semanticName": "stageEl"
+        },
+        {
+          "name": "ip",
+          "role": "gameplay PureFunction（推断）",
+          "semanticName": "sayEl"
+        },
+        {
+          "name": "ap",
+          "role": "input PureFunction（推断）",
+          "semanticName": "hintEl"
+        },
+        {
+          "name": "op",
+          "role": "gameplay PureFunction（推断）",
+          "semanticName": "hudEl"
+        },
+        {
+          "name": "sp",
+          "role": "ui PureFunction（推断）",
+          "semanticName": "titleEl"
+        },
+        {
+          "name": "cp",
+          "role": "ui PureFunction（推断）",
+          "semanticName": "resultEl"
+        },
+        {
+          "name": "lp",
+          "role": "input PureFunction（推断）",
+          "semanticName": "resumeEl"
+        },
+        {
+          "name": "up",
+          "role": "ui PureFunction（推断）",
+          "semanticName": "bookEl"
+        },
+        {
+          "name": "dp",
+          "role": "ui PureFunction（推断）",
+          "semanticName": "rankEl"
+        },
+        {
+          "name": "fp",
+          "role": "gameplay PureFunction（推断）",
+          "semanticName": "loadEl"
+        },
+        {
+          "name": "mp",
+          "role": "ui PureFunction（推断）",
+          "semanticName": "showFatalLoadError"
+        },
+        {
+          "name": "Mp",
+          "role": "input PureFunction（推断）"
+        },
+        {
+          "name": "Pp",
+          "role": "input PureFunction（推断）",
+          "semanticName": "isAnyDialogOpen"
+        },
+        {
+          "name": "qp",
+          "role": "gameplay PureFunction（推断）",
+          "semanticName": "sleepPromise"
+        },
+        {
+          "name": "Jp",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "em",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "tm",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "nm",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "Wm",
+          "role": "ui PureFunction（推断）"
+        },
+        {
+          "name": "ah",
+          "role": "gameplay PureFunction（推断）"
+        },
+        {
+          "name": "oh",
+          "role": "gameplay PureFunction（推断）"
+        }
+      ]
+    },
+    {
+      "path": "src/services/api.js",
+      "batch": "3.3",
+      "sealed": false,
+      "symbols": [
+        {
+          "name": "bf",
+          "role": "storage Immutable（推断）",
+          "semanticName": "lsKeyDeviceId"
+        },
+        {
+          "name": "xf",
+          "role": "storage Immutable（推断）",
+          "semanticName": "lsKeyPlayerName"
+        },
+        {
+          "name": "Sf",
+          "role": "storage Immutable（推断）",
+          "semanticName": "lsKeySentTicket"
+        },
+        {
+          "name": "Cf",
+          "role": "storage Immutable（推断）",
+          "semanticName": "lsKeyKeptEntry"
+        },
+        {
+          "name": "wf",
+          "role": "services Immutable（推断）",
+          "semanticName": "apiPostRequestConfig"
+        },
+        {
+          "name": "Tf",
+          "role": "storage PureFunction（推断）",
+          "semanticName": "readWriteLocalStorage"
+        },
+        {
+          "name": "Ef",
+          "role": "config Immutable（推断）",
+          "semanticName": "deviceIdFormatRegex"
+        },
+        {
+          "name": "Af",
+          "role": "services PureFunction（推断）",
+          "semanticName": "fetchApiJson"
+        },
+        {
+          "name": "jf",
+          "role": "services PureFunction（推断）",
+          "semanticName": "isClientSideApiError"
+        },
+        {
+          "name": "Mf",
+          "role": "services PureFunction（推断）",
+          "semanticName": "delayMs"
+        },
+        {
+          "name": "Nf",
+          "role": "gameplay PureFunction（推断）",
+          "semanticName": "pickEarliestDoneHash"
+        },
+        {
+          "name": "$f",
+          "role": "gameplay PureFunction（推断）",
+          "semanticName": "waitForGameFonts"
+        }
+      ]
+    },
+    {
+      "path": "src/ui/share.js",
+      "batch": "3.3",
+      "sealed": false,
+      "symbols": [
+        {
+          "name": "Rf",
+          "role": "ui PureFunction（推断）",
+          "semanticName": "runTitleSlashFx"
+        },
+        {
+          "name": "Hf",
+          "role": "gameplay PureFunction（推断）",
+          "semanticName": "buildShareResultText"
+        },
+        {
+          "name": "Uf",
+          "role": "gameplay PureFunction（推断）",
+          "semanticName": "buildXIntentPostUrl"
+        },
+        {
+          "name": "Wf",
+          "role": "ui PureFunction（推断）",
+          "semanticName": "prefersNativeShareSheet"
+        },
+        {
+          "name": "Qf",
+          "role": "ui PureFunction（推断）",
+          "semanticName": "captureShareCanvas"
+        },
+        {
+          "name": "ep",
+          "role": "gameplay PureFunction（推断）",
+          "semanticName": "renderShareJpegFile"
+        },
+        {
+          "name": "tp",
+          "role": "gameplay PureFunction（推断）",
+          "semanticName": "canShareImageFiles"
+        },
+        {
+          "name": "np",
+          "role": "gameplay PureFunction（推断）",
+          "semanticName": "canSharePayload"
+        }
       ]
     }
   ],
